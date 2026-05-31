@@ -253,7 +253,6 @@ export default function App() {
         const data = snap.data();
         setRoomData(data);
 
-        // Synchronize or assign user positions inside story builder game
         if (data.storyGame && data.players?.player1 && data.players?.player2) {
           if (data.storyGame.p1Uid !== data.players.player1 || data.storyGame.p2Uid !== data.players.player2) {
             await updateDoc(roomDocRef, {
@@ -1290,6 +1289,9 @@ export default function App() {
       </div>
     );
   }
+
+  return null;
+}
 
   return null;
 }
