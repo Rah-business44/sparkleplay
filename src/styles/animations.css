@@ -1,0 +1,264 @@
+/* SparklePlay Storybook Motion & Tactile UI Library */
+
+@keyframes sp-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes sp-float-slow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(14px, -6px, 0);
+  }
+}
+
+@keyframes sp-twinkle {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.85) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(12deg);
+  }
+}
+
+@keyframes sp-pop-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.45) rotate(-8deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.12) rotate(3deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes sp-jiggle {
+  0%, 100% {
+    transform: rotate(0deg) scale(1);
+  }
+  25% {
+    transform: rotate(-5deg) scale(1.06);
+  }
+  75% {
+    transform: rotate(5deg) scale(1.06);
+  }
+}
+
+@keyframes sp-hop {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  45% {
+    transform: translateY(-12px) rotate(6deg);
+  }
+}
+
+@keyframes sp-sprint-bob {
+  0%, 100% {
+    transform: translateY(0px) rotate(4deg) scale(1);
+  }
+  50% {
+    transform: translateY(-9px) rotate(-3deg) scale(1.06);
+  }
+}
+
+@keyframes sp-page-enter {
+  0% {
+    opacity: 0;
+    transform: translateX(18px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes sp-curtain-reveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes sp-confetti-fall {
+  0% {
+    transform: translate3d(0, -10%, 0) rotate(0deg);
+    opacity: 1;
+  }
+  85% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate3d(var(--drift, 30px), 115vh, 0) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+@keyframes sp-particle-burst {
+  0% {
+    transform: translate(-50%, -50%) scale(0.4);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(-50% + var(--tx, 0px)), calc(-50% + var(--ty, -60px))) scale(1.15) rotate(var(--rot, 120deg));
+    opacity: 0;
+  }
+}
+
+@keyframes sp-bubble-rise {
+  0% {
+    transform: translateY(20px) scale(0.6);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(-120px) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes sp-cheer-float {
+  0% {
+    transform: translateY(20px) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    transform: translateY(-8px) scale(1.15);
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(-48px) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-80px) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes sp-win-line-draw {
+  0% {
+    stroke-dashoffset: 400;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes sp-shimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.sp-animate-float {
+  animation: sp-float 3.4s ease-in-out infinite;
+}
+
+.sp-animate-float-slow {
+  animation: sp-float-slow 6.5s ease-in-out infinite;
+}
+
+.sp-animate-twinkle {
+  animation: sp-twinkle 2.6s ease-in-out infinite;
+}
+
+.sp-animate-pop-in {
+  animation: sp-pop-in 0.42s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.sp-animate-jiggle {
+  animation: sp-jiggle 1.4s ease-in-out infinite;
+}
+
+.sp-animate-hop {
+  animation: sp-hop 0.75s ease-in-out infinite;
+}
+
+.sp-animate-sprint {
+  animation: sp-sprint-bob 0.28s ease-in-out infinite;
+}
+
+.sp-animate-page {
+  animation: sp-page-enter 0.35s ease-out both;
+}
+
+.sp-animate-curtain {
+  animation: sp-curtain-reveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.sp-animate-bubble {
+  animation: sp-bubble-rise 3.2s ease-in infinite;
+}
+
+.sp-animate-cheer {
+  animation: sp-cheer-float 2.2s ease-out forwards;
+}
+
+.sp-win-line {
+  stroke-dasharray: 400;
+  stroke-dashoffset: 0;
+  animation: sp-win-line-draw 0.55s ease-out both;
+}
+
+/* Tactile storybook toy button depth */
+.sp-toy-btn {
+  transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.14s ease, filter 0.14s ease;
+}
+.sp-toy-btn:active:not(:disabled) {
+  transform: translateY(3px) scale(0.97);
+}
+
+.sp-glass-card {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* Respect both OS reduced-motion preference AND in-app Calm Mode */
+@media (prefers-reduced-motion: reduce) {
+  .sp-animate-float,
+  .sp-animate-float-slow,
+  .sp-animate-twinkle,
+  .sp-animate-jiggle,
+  .sp-animate-hop,
+  .sp-animate-sprint,
+  .sp-animate-bubble,
+  .animate-bounce,
+  .animate-pulse {
+    animation: none !important;
+  }
+}
+
+.calm-mode .sp-animate-float,
+.calm-mode .sp-animate-float-slow,
+.calm-mode .sp-animate-twinkle,
+.calm-mode .sp-animate-jiggle,
+.calm-mode .sp-animate-hop,
+.calm-mode .sp-animate-sprint,
+.calm-mode .sp-animate-bubble,
+.calm-mode .animate-bounce,
+.calm-mode .animate-pulse {
+  animation: none !important;
+}
