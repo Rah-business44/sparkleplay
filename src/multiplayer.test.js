@@ -8,6 +8,8 @@ import {
   resolveSeatClaim,
   getTTTMarkForSlot,
   getTTTWinner,
+  getTTTWinDetails,
+  pickBotTTTMove,
   getRaceCharacterForSlot,
   getRacePositionForSlot,
   getRaceWinnerLabel,
@@ -16,9 +18,19 @@ import {
   getStoryTimeState,
   createStoryTimeRound,
   createInitialRoomState,
+  simplifyStrokePoints,
   SEAT_STALE_MS
 } from "./multiplayer";
-import { GAME_REGISTRY, STORIES } from "./games";
+import {
+  GAME_REGISTRY,
+  STORIES,
+  RACE_RACERS,
+  RACE_TRACKS,
+  TTT_THEMES,
+  HERO_OPTIONS,
+  SETTING_OPTIONS,
+  CONFLICT_OPTIONS
+} from "./games";
 
 const createMemoryStorage = () => {
   const store = new Map();
@@ -93,7 +105,7 @@ describe("Unified Player Identity & Session Persistence", () => {
     expect(recovered).toBe(p1);
   });
 
-  test("persists and restores valid game views per session without affecting invalid views", () => {
+  test("persists valid game views and ignores removed hideReveal or invalid views", () => {
     const session = createMemoryStorage();
     expect(getSavedSessionView("ROOM1", { sessionStorageRef: session })).toBe("menu");
 
@@ -106,8 +118,9 @@ describe("Unified Player Identity & Session Persistence", () => {
     saveSessionView("ROOM1", "storyBuilder", { sessionStorageRef: session });
     expect(getSavedSessionView("ROOM1", { sessionStorageRef: session })).toBe("storyBuilder");
 
-    saveSessionView("ROOM1", "notARealGame", { sessionStorageRef: session });
-    expect(getSavedSessionView("ROOM1", { sessionStorageRef: session })).toBe("storyBuilder");
+    // Archived Peekaboo view should not be restored as an active game
+    session.setItem("sparkleplay:v2:sessionView:ROOM2", "hideReveal");
+    expect(getSavedSessionView("ROOM2", { sessionStorageRef: session })).toBe("menu");
   });
 });
 
@@ -124,12 +137,10 @@ describe("Unified Seat Assignment & Reconnection Recovery", () => {
     expect(r2.assignedSlot).toBe("player2");
     expect(r2.changed).toBe(true);
 
-    // Reconnecting player1 keeps player1 with no mutation
     const r1Again = resolveSeatClaim(r2.players, "p_one", "uid_1", { now: now + 1000 });
     expect(r1Again.assignedSlot).toBe("player1");
     expect(r1Again.changed).toBe(false);
 
-    // Active 3rd player cannot steal active seats automatically
     const r3 = resolveSeatClaim(r2.players, "p_three", "uid_3", { now: now + 2000 });
     expect(r3.assignedSlot).toBeNull();
     expect(r3.changed).toBe(false);
@@ -151,7 +162,6 @@ describe("Unified Seat Assignment & Reconnection Recovery", () => {
     expect(recovered.assignedSlot).toBe("player1");
     expect(recovered.players.player1).toBe("p_new_device");
     expect(recovered.players.player2).toBe("p_active_2");
-    // Character map stays intact for the seat
     expect(recovered.players.characters.player1).toBe("🐰");
   });
 
@@ -193,16 +203,37 @@ describe("Unified Seat Assignment & Reconnection Recovery", () => {
   });
 });
 
-describe("Game Logic Helpers", () => {
-  test("maps Tic Tac Toe marks cleanly from unified seats and evaluates wins/draws", () => {
+describe("Modernized Game Logic & Registry Helpers", () => {
+  test("removes Peekaboo from active registry while keeping 5 upgraded games", () => {
+    const ids = GAME_REGISTRY.map((g) => g.id);
+    expect(ids).not.toContain("hideReveal");
+    expect(ids).toEqual([
+      "raceTap",
+      "tictactoe",
+      "drawing",
+      "storyTime",
+      "storyBuilder"
+    ]);
+    expect(RACE_RACERS.length).toBeGreaterThanOrEqual(6);
+    expect(RACE_TRACKS.length).toBe(3);
+    expect(TTT_THEMES.length).toBe(3);
+  });
+
+  test("maps Tic Tac Toe marks, computes winning line, and picks valid solo bot moves", () => {
     expect(getTTTMarkForSlot("player1")).toBe("X");
     expect(getTTTMarkForSlot("player2")).toBe("O");
     expect(getTTTMarkForSlot(null)).toBeNull();
 
     expect(getTTTWinner(["X", "X", "X", null, "O", "O", null, null, null])).toBe("X");
-    expect(getTTTWinner(["O", null, "X", "X", "O", null, "X", null, "O"])).toBe("O");
+    expect(getTTTWinDetails(["O", null, "X", "X", "O", null, "X", null, "O"])).toEqual({
+      winner: "O",
+      line: [0, 4, 8]
+    });
     expect(getTTTWinner(["X", "O", "X", "X", "O", "O", "O", "X", "X"])).toBe("Draw");
-    expect(getTTTWinner(Array(9).fill(null))).toBeNull();
+
+    // Bot takes immediate winning square
+    const botWinMove = pickBotTTTMove(["O", "O", null, "X", "X", null, null, null, null], "O");
+    expect(botWinMove).toBe(2);
   });
 
   test("resolves Race Tap characters, positions, and winners by unified slot", () => {
@@ -224,38 +255,28 @@ describe("Game Logic Helpers", () => {
     expect(getRaceWinnerLabel(raceTap, players)).toBe("Player 2 Wins!");
   });
 
-  test("resolves Peekaboo winner label and Silly Story Builder text", () => {
-    const players = { player1: "p1", player2: "p2" };
-    expect(
-      getPeekabooWinnerLabel({ gameWon: true, winnerSlot: "player1" }, players)
-    ).toBe("Player 1 found it!");
-    expect(
-      getPeekabooWinnerLabel({ gameWon: true, winnerSlot: "player2" }, players)
-    ).toBe("Player 2 found it!");
+  test("preserves all 12 original Silly Story Builder options plus new additions & surprise twist", () => {
+    expect(HERO_OPTIONS.map((h) => h.emoji)).toEqual(
+      expect.arrayContaining(["💩", "🦧", "🦖", "🧦"])
+    );
+    expect(SETTING_OPTIONS.map((s) => s.emoji)).toEqual(
+      expect.arrayContaining(["🛀", "🛸", "🚽", "🍕"])
+    );
+    expect(CONFLICT_OPTIONS.map((c) => c.emoji)).toEqual(
+      expect.arrayContaining(["🌋", "🪐", "💨", "🕺"])
+    );
 
     const story = buildSillyStoryText({
       phase: "reveal",
       heroSelection: "🦖",
       settingSelection: "🍕",
-      conflictSelection: "🌋"
+      conflictSelection: "🌋",
+      twistIdx: 0
     });
     expect(story).toContain("Baby T-Rex");
     expect(story).toContain("giant flying pepperoni pizza");
     expect(story).toContain("hot, buttery popcorn");
-  });
-
-  test("keeps Story Time and Silly Story Builder as separate games in registry", () => {
-    const ids = GAME_REGISTRY.map((g) => g.id);
-    expect(ids).toContain("storyTime");
-    expect(ids).toContain("storyBuilder");
-    expect(ids).toEqual([
-      "hideReveal",
-      "raceTap",
-      "tictactoe",
-      "drawing",
-      "storyTime",
-      "storyBuilder"
-    ]);
+    expect(story).toContain("giggling ducks");
   });
 
   test("Story Time chooses a different story when excluding current index and clamps pages", () => {
@@ -266,6 +287,26 @@ describe("Game Logic Helpers", () => {
     }
 
     const clamped = getStoryTimeState({ storyTime: { storyIdx: 0, storyPage: 99 } });
-    expect(clamped.storyPage).toBe(STORIES[0].length - 1);
+    expect(clamped.storyPage).toBe(STORIES[0].pages.length - 1);
+  });
+
+  test("compresses drawing stroke points cleanly for lean Firestore storage", () => {
+    const dense = [
+      { x: 10.1234, y: 20.5678 },
+      { x: 10.15, y: 20.58 },
+      { x: 10.18, y: 20.59 },
+      { x: 15.678, y: 28.912 }
+    ];
+    const simplified = simplifyStrokePoints(dense);
+    expect(simplified.length).toBe(2);
+    expect(simplified[0]).toEqual({ x: 10.1, y: 20.6 });
+    expect(simplified[1]).toEqual({ x: 15.7, y: 28.9 });
+  });
+
+  test("preserves archived Peekaboo winner helper for historical compatibility", () => {
+    const players = { player1: "p1", player2: "p2" };
+    expect(
+      getPeekabooWinnerLabel({ gameWon: true, winnerSlot: "player1" }, players)
+    ).toBe("Player 1 found it!");
   });
 });

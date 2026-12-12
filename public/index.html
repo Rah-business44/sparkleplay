@@ -2,45 +2,69 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
-    <meta name="theme-color" content="#4f46e5" />
-    <meta name="description" content="SparklePlay - Remote play for little ones" />
-    
-    <!-- We use the Tailwind CDN for quick styling in this prototype -->
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"
+    />
+    <meta name="theme-color" content="#6366f1" />
+    <meta
+      name="description"
+      content="SparklePlay — Magical remote co-play and interactive storybooks for little ones"
+    />
+
+    <!-- Playful rounded storybook typography with instant system fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <title>SparklePlay</title>
-    
-<style>
-  html, body, #root {
-    margin: 0;
-    padding: 0;
-    width: 100%;
-    min-height: 100%;
-  }
 
-  body {
-    overflow-x: hidden;
-    background: #f8fafc;
-    -webkit-text-size-adjust: 100%;
-    overscroll-behavior-y: none;
-  }
+    <style>
+      html,
+      body,
+      #root {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100%;
+      }
 
-  #root {
-    min-height: 100dvh;
-  }
+      body {
+        overflow-x: hidden;
+        background: #fef9ef;
+        color: #1e293b;
+        font-family: "Nunito", "Quicksand", ui-rounded, "SF Pro Rounded", system-ui, -apple-system, sans-serif;
+        -webkit-text-size-adjust: 100%;
+        overscroll-behavior-y: none;
+        -webkit-tap-highlight-color: transparent;
+      }
 
-  .transition-colors {
-    transition-property: background-color, border-color, color, fill, stroke;
-    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
-    transition-duration: 700ms;
-  }
-</style>
+      h1,
+      h2,
+      h3,
+      .font-display {
+        font-family: "Fredoka", "Nunito", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+      }
+
+      #root {
+        min-height: 100dvh;
+      }
+
+      .transition-colors {
+        transition-property: background-color, border-color, color, fill, stroke;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 700ms;
+      }
+    </style>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
-    
-    <!-- This is where React will inject your SparklePlay app -->
     <div id="root"></div>
   </body>
 </html>

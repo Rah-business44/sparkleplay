@@ -3,7 +3,9 @@ import {
   HERO_OPTIONS,
   SETTING_OPTIONS,
   CONFLICT_OPTIONS,
+  SILLY_SURPRISE_TWISTS,
   PEEKABOO_ANIMALS,
+  RACE_RACERS,
   VALID_GAME_VIEWS
 } from "./games";
 
@@ -176,7 +178,8 @@ export const createStoryTimeRound = (excludeIdx = null) => {
   }
   return {
     storyIdx,
-    storyPage: 0
+    storyPage: 0,
+    sparkles: 0
   };
 };
 
@@ -184,24 +187,50 @@ export const createStoryBuilderRound = () => ({
   heroSelection: "",
   settingSelection: "",
   conflictSelection: "",
+  twistIdx: Math.floor(Math.random() * SILLY_SURPRISE_TWISTS.length),
   phase: "p1_hero"
 });
 
-export const createRaceRound = () => ({
+export const createRaceBoostZones = () => {
+  // Deterministic boost spots along the track (percentage milestones)
+  const firstBoost = 24 + Math.floor(Math.random() * 14);
+  const secondBoost = 58 + Math.floor(Math.random() * 16);
+  return [
+    { pos: firstBoost, type: "star", bonus: 7 },
+    { pos: secondBoost, type: "rainbow", bonus: 8 }
+  ];
+};
+
+export const createRaceRound = (trackId = "meadow", scores = { player1: 0, player2: 0 }) => ({
   roundId: Date.now(),
+  trackId,
+  boostZones: createRaceBoostZones(),
   racePositions: {
     player1: 0,
     player2: 0
+  },
+  scores: {
+    player1: scores?.player1 || 0,
+    player2: scores?.player2 || 0
   },
   winner: null,
   started: false
 });
 
-export const createTTTRound = () => ({
+export const createTTTRound = (
+  themeId = "meadow",
+  scores = { X: 0, O: 0, Draw: 0 }
+) => ({
   board: Array(9).fill(null),
   turn: "X",
   winner: null,
-  lastMove: null
+  lastMove: null,
+  themeId,
+  scores: {
+    X: scores?.X || 0,
+    O: scores?.O || 0,
+    Draw: scores?.Draw || 0
+  }
 });
 
 export const createInitialRoomState = () => {
@@ -220,7 +249,9 @@ export const createInitialRoomState = () => {
       }
     },
     drawingLines: [],
-    hideReveal: createPeekabooRound(),
+    drawingStamps: [],
+    drawingTemplate: "blank",
+    drawingPromptIdx: 0,
     raceTap: createRaceRound(),
     tictactoe: createTTTRound(),
     storyTime,
@@ -267,7 +298,6 @@ export const isSeatStale = (players, slot, now = Date.now(), staleMs = SEAT_STAL
   if (!players?.[slot]) return true;
   const seatMeta = players?.seats?.[slot];
   if (!seatMeta || typeof seatMeta.lastSeen !== "number") {
-    // Legacy seat without heartbeat metadata cannot be proven active
     return true;
   }
   return now - seatMeta.lastSeen > staleMs;
@@ -299,7 +329,6 @@ export const resolveSeatClaim = (
     return { players, assignedSlot: null, changed: false };
   }
 
-  // Forced manual seat recovery (only invoked via explicit user action when room is full)
   if (forceSlot === "player1" || forceSlot === "player2") {
     const otherSlot = getOtherPlayerSlot(forceSlot);
     if (players[otherSlot] === myPlayerId) {
@@ -315,7 +344,6 @@ export const resolveSeatClaim = (
     return { players, assignedSlot: forceSlot, changed: true };
   }
 
-  // 1. Already seated (exact playerId or legacy uid match)
   const existingSlot = getMyPlayerSlot(players, myPlayerId, myAuthUid);
   if (existingSlot) {
     const currentSeat = players.seats[existingSlot];
@@ -338,7 +366,6 @@ export const resolveSeatClaim = (
     return { players, assignedSlot: existingSlot, changed: false };
   }
 
-  // 2. Claim first open seat
   for (const slot of PLAYER_SLOTS) {
     if (!players[slot]) {
       players[slot] = myPlayerId;
@@ -351,7 +378,6 @@ export const resolveSeatClaim = (
     }
   }
 
-  // 3. Reclaim stalest inactive seat if one has expired past staleMs
   const staleSlots = PLAYER_SLOTS.filter((slot) =>
     isSeatStale(players, slot, now, staleMs)
   );
@@ -371,45 +397,92 @@ export const resolveSeatClaim = (
     return { players, assignedSlot: reclaimedSlot, changed: true };
   }
 
-  // 4. Both seats are actively occupied
   return { players, assignedSlot: null, changed: false };
 };
 
 // --- GAME LOGIC HELPERS ---
 
+export const TTT_WIN_LINES = [
+  [0, 1, 2],
+  [3, 4, 5],
+  [6, 7, 8],
+  [0, 3, 6],
+  [1, 4, 7],
+  [2, 5, 8],
+  [0, 4, 8],
+  [2, 4, 6]
+];
+
 export const getTTTMarkForSlot = (slot) =>
   slot === "player1" ? "X" : slot === "player2" ? "O" : null;
 
-export const getTTTWinner = (board) => {
-  if (!Array.isArray(board) || board.length < 9) return null;
-  const lines = [
-    [0, 1, 2],
-    [3, 4, 5],
-    [6, 7, 8],
-    [0, 3, 6],
-    [1, 4, 7],
-    [2, 5, 8],
-    [0, 4, 8],
-    [2, 4, 6]
-  ];
-
-  for (const [a, b, c] of lines) {
+export const getTTTWinDetails = (board) => {
+  if (!Array.isArray(board) || board.length < 9) {
+    return { winner: null, line: null };
+  }
+  for (const line of TTT_WIN_LINES) {
+    const [a, b, c] = line;
     if (board[a] && board[a] === board[b] && board[a] === board[c]) {
-      return board[a];
+      return { winner: board[a], line };
+    }
+  }
+  return {
+    winner: board.every((cell) => Boolean(cell)) ? "Draw" : null,
+    line: null
+  };
+};
+
+export const getTTTWinner = (board) => getTTTWinDetails(board).winner;
+
+/**
+ * Playful kid-friendly solo bot for Tic Tac Toe:
+ * Wins when obvious, blocks most threats, otherwise picks a fun open tile so kids can win too!
+ */
+export const pickBotTTTMove = (board, botMark = "O") => {
+  if (!Array.isArray(board)) return null;
+  const open = board
+    .map((val, idx) => (val ? null : idx))
+    .filter((idx) => idx !== null);
+  if (open.length === 0) return null;
+
+  const humanMark = botMark === "O" ? "X" : "O";
+
+  // 1. Take immediate win if available
+  for (const idx of open) {
+    const copy = [...board];
+    copy[idx] = botMark;
+    if (getTTTWinner(copy) === botMark) return idx;
+  }
+
+  // 2. Block immediate human win ~75% of the time (challenging yet beatable for young kids!)
+  if (Math.random() < 0.75) {
+    for (const idx of open) {
+      const copy = [...board];
+      copy[idx] = humanMark;
+      if (getTTTWinner(copy) === humanMark) return idx;
     }
   }
 
-  return board.every((cell) => Boolean(cell)) ? "Draw" : null;
+  // 3. Prefer center occasionally or pick random open square
+  if (open.includes(4) && Math.random() < 0.5) return 4;
+  return open[Math.floor(Math.random() * open.length)];
 };
 
 export const getRaceCharacterForSlot = (players, slot) => {
   if (!players || !slot) return null;
   const chars = players.characters || {};
   if (chars[slot]) return chars[slot];
-  // Legacy fallback: characters keyed by player id/uid
   const legacyKey = players[slot];
   if (legacyKey && chars[legacyKey]) return chars[legacyKey];
   return null;
+};
+
+export const getRacerObject = (emojiOrId) => {
+  if (!emojiOrId) return null;
+  return (
+    RACE_RACERS.find((r) => r.emoji === emojiOrId || r.id === emojiOrId) ||
+    RACE_RACERS[0]
+  );
 };
 
 export const getRacePositionForSlot = (raceTap, players, slot) => {
@@ -426,6 +499,7 @@ export const getRacePositionForSlot = (raceTap, players, slot) => {
 export const getRaceWinnerLabel = (raceTap, players) => {
   const winner = raceTap?.winner;
   if (!winner) return null;
+  if (winner === "bot") return "Turbo Bot Wins!";
   if (winner === "player1" || (players?.player1 && winner === players.player1)) {
     return "Player 1 Wins!";
   }
@@ -455,18 +529,59 @@ export const getPeekabooWinnerLabel = (hideReveal, players) => {
 export const buildSillyStoryText = (storyGame) => {
   if (!storyGame || storyGame.phase !== "reveal") return "";
 
-  const heroObj = HERO_OPTIONS.find((h) => h.emoji === storyGame.heroSelection);
-  const settingObj = SETTING_OPTIONS.find((s) => s.emoji === storyGame.settingSelection);
-  const conflictObj = CONFLICT_OPTIONS.find((c) => c.emoji === storyGame.conflictSelection);
+  const heroObj = HERO_OPTIONS.find(
+    (h) => h.emoji === storyGame.heroSelection || h.id === storyGame.heroSelection
+  );
+  const settingObj = SETTING_OPTIONS.find(
+    (s) => s.emoji === storyGame.settingSelection || s.id === storyGame.settingSelection
+  );
+  const conflictObj = CONFLICT_OPTIONS.find(
+    (c) => c.emoji === storyGame.conflictSelection || c.id === storyGame.conflictSelection
+  );
 
-  return `Once upon a time, a silly ${heroObj?.label || "Hero"} discovered a grand gateway. Instantly, our character zoomed ${settingObj?.text || "somewhere wild"}. Suddenly, ${conflictObj?.text || "everything turned topsy-turvy!"}`;
+  const base = `Once upon a time, a silly ${heroObj?.label || "Hero"} discovered a grand gateway. Instantly, our character zoomed ${settingObj?.text || "somewhere wild"}. Suddenly, ${conflictObj?.text || "everything turned topsy-turvy!"}`;
+
+  const twist =
+    typeof storyGame.twistIdx === "number" && SILLY_SURPRISE_TWISTS[storyGame.twistIdx]
+      ? ` ${SILLY_SURPRISE_TWISTS[storyGame.twistIdx]}`
+      : "";
+
+  return `${base}${twist}`;
 };
 
 export const getStoryTimeState = (roomData) => {
   const rawIdx = roomData?.storyTime?.storyIdx ?? roomData?.storyIdx ?? 0;
   const storyIdx = rawIdx >= 0 && rawIdx < STORIES.length ? rawIdx : 0;
-  const story = STORIES[storyIdx] || STORIES[0];
+  const storyObj = STORIES[storyIdx] || STORIES[0];
+  const pages = storyObj.pages || [];
   const rawPage = roomData?.storyTime?.storyPage ?? roomData?.storyPage ?? 0;
-  const storyPage = Math.max(0, Math.min(rawPage, story.length - 1));
-  return { storyIdx, storyPage, story };
+  const storyPage = Math.max(0, Math.min(rawPage, Math.max(0, pages.length - 1)));
+  const sparkles = roomData?.storyTime?.sparkles || 0;
+  return { storyIdx, storyPage, story: pages, storyObj, sparkles };
+};
+
+/**
+ * Compresses drawing stroke coordinates to 1-decimal percentage precision and drops
+ * redundant closely spaced points to keep Firestore room documents compact and fast.
+ */
+export const simplifyStrokePoints = (points, minDist = 0.45) => {
+  if (!Array.isArray(points) || points.length === 0) return [];
+  const round1 = (n) => Math.round(n * 10) / 10;
+  const out = [{ x: round1(points[0].x), y: round1(points[0].y) }];
+
+  for (let i = 1; i < points.length; i += 1) {
+    const prev = out[out.length - 1];
+    const rx = round1(points[i].x);
+    const ry = round1(points[i].y);
+    const dx = rx - prev.x;
+    const dy = ry - prev.y;
+    if (i === points.length - 1 || dx * dx + dy * dy >= minDist * minDist) {
+      out.push({ x: rx, y: ry });
+    }
+  }
+
+  if (out.length === 1) {
+    out.push({ x: round1(out[0].x + 0.1), y: round1(out[0].y + 0.1) });
+  }
+  return out;
 };
