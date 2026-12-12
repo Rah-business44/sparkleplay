@@ -1,14 +1,17 @@
 # SparklePlay Modernization Plan
 
-> **Status:** Draft — Awaiting creative direction approval before application code changes begin.
-> **Approved Functional Baseline:** Commit `2eb89f6`
-> **Rollback Checkpoints:**
+> **Status:** Completed, Physically Verified (13/13 two-device playtests passed), and Approved as the new SparklePlay baseline. Ready for Phase 4 (**Puppy's Phonics Adventure** integration handoff from Codex).
+> **Approved Modernized Baseline:** Commit `8649681`
+> - Git Tag: `baseline-modernized-v1` → `8649681`
+> - Checkpoint Branch: `checkpoint/modernized-baseline` → `8649681`
+>
+> **Preserved Earlier Multiplayer Rollback Point:** Commit `2eb89f6`
 > - Git Tag: `baseline-multiplayer-v1` → `2eb89f6`
 > - Preservation Branch: `checkpoint/multiplayer-baseline` → `2eb89f6`
 > - Tested PR Branch: `fix/sparkleplay-multiplayer` (PR #1) → `2eb89f6`
 > - Production (`main`): Untouched (`37a90d3` live on `sparkleplay.vercel.app`)
 >
-> **Working Branch for Plan & Future Implementation:** `feat/sparkleplay-modernization`
+> **Active Development Branch:** `feat/sparkleplay-modernization` (PR #2)
 
 ---
 

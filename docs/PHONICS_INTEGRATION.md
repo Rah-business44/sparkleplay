@@ -1,12 +1,17 @@
 # Puppy's Phonics Adventure — SparklePlay Integration Contract
 
 > **Purpose:** Interface guide for incorporating Codex's **Puppy's Phonics Adventure** handoff package into SparklePlay without recreating phonics content, breaking existing voice recordings, or touching multiplayer core logic.
+>
+> **Integration Baseline & Readiness Status:**
+> - **SparklePlay Approved Baseline:** `baseline-modernized-v1` (tag) / `checkpoint/modernized-baseline` (branch) → commit `8649681` (13/13 physical two-device playtests passed).
+> - **Previous Rollback Checkpoint:** `baseline-multiplayer-v1` (tag) / `checkpoint/multiplayer-baseline` (branch) → commit `2eb89f6`.
+> - **Awaiting Codex Handoff:** Ready to incorporate Codex's audited package (**30 adventures**, **181 preserved audio recordings**, **10 browser test suites**) on a dedicated integration branch off `baseline-modernized-v1` once the GitHub-accessible handoff is delivered.
 
 ---
 
 ## 1. Non-Destructive Integration Principles
 
-1. **Preserve Existing Phonics Recordings & Progression:** Do not replace recorded phonics audio clips or educational progression state. Mount existing phonics audio assets under `public/assets/phonics/audio/` and invoke them through SparklePlay's audio engine so global **Sound Effects** preferences are respected cleanly.
+1. **Preserve All 30 Adventures, 181 Phonics Recordings & Progression:** Do not replace recorded phonics audio clips or educational progression state. Mount existing phonics audio assets under `public/assets/phonics/audio/` (retaining Codex's exact filenames/manifest paths) and play them cleanly via SparklePlay's `soundEngine.playAudioUrl()` (or the phonics package's audio player wired to `usePreferences().sfxEnabled`) so global **Sound Effects** preferences are respected cleanly.
 2. **Zero Changes to Seat Assignment or Room Sharing:** Multiplayer identity (`player1` / `player2`), shareable `?room=CODE` URLs, session refresh recovery, and heartbeat reconnection live entirely in [src/multiplayer.js](../src/multiplayer.js) and [src/App.jsx](../src/App.jsx). Phonics receives them via standard props.
 3. **Isolated Room State Slice:** Any cooperative or shared phonics state belongs strictly under a dedicated top-level Firestore room slice (e.g., `roomData.phonicsAdventure`), while individual child progression/bookmarks stay in `localStorage` (or an explicit per-profile store) so Firestore documents remain lean and never overwrite other games.
 

@@ -1,14 +1,16 @@
 # SparklePlay Modernization — Development Progress & Asset Log
 
-> **Branch:** `feat/sparkleplay-modernization`
-> **Protected Baseline Checkpoint:** `baseline-multiplayer-v1` (tag) & `checkpoint/multiplayer-baseline` (branch) → commit `2eb89f6`
+> **Branch:** `feat/sparkleplay-modernization` (PR #2)
+> **Approved Modernized Baseline (Primary Checkpoint):** `baseline-modernized-v1` (tag) & `checkpoint/modernized-baseline` (branch) → commit `8649681`
+> **Preserved Multiplayer Baseline (Secondary Rollback Point):** `baseline-multiplayer-v1` (tag) & `checkpoint/multiplayer-baseline` (branch) → commit `2eb89f6`
 > **Production (`main`):** Untouched (`37a90d3` live on `sparkleplay.vercel.app`)
+> **Next Phase:** Ready to receive Codex's **Puppy's Phonics Adventure** handoff package (30 adventures, 181 preserved recordings, 10 passing browser test suites).
 
 ---
 
 ## 1. Completed Milestones
 
-- [x] **Stable Baseline Checkpointed:** Locked commit `2eb89f6` via Git tag `baseline-multiplayer-v1` and branch `checkpoint/multiplayer-baseline` pushed to `origin`.
+- [x] **Multiplayer Baseline Preserved (`2eb89f6`):** Locked via Git tag `baseline-multiplayer-v1` and branch `checkpoint/multiplayer-baseline` pushed to `origin`.
 - [x] **Modernization Plan Authored:** Saved full architecture & creative blueprint in [docs/MODERNIZATION_PLAN.md](./MODERNIZATION_PLAN.md).
 - [x] **Peekaboo Removed & Archived:** Removed `hideReveal` from active `GAME_REGISTRY` and archived its full verified source in [src/legacy/PeekabooArchive.jsx](../src/legacy/PeekabooArchive.jsx).
 - [x] **Visual Asset Generation & Optimization Pipeline:** Generated 12 bespoke *Storybook Meadow & Starlight Workshop* illustrations and processed 24 optimized web assets (`2.7 MB` total) into `public/assets/`.
@@ -20,11 +22,43 @@
   - [DrawingPadGame.jsx](../src/games/DrawingPadGame.jsx): Cozy sunlit craft table frame, Marker/Crayon/Magic Rainbow Sparkle brushes, 3 brush sizes, 8 cartoon sticker stamps, 5 shared coloring templates, collaborative Idea Wheel prompts, Undo, PNG download, and stroke point compression.
   - [StoryTimeGame.jsx](../src/games/StoryTimeGame.jsx): Interactive illustrated picture-book stage for all 8 stories, tap-to-sparkle environmental sounds & shared sparkle counter, parent-child conversation prompts, visual 8-book Bookshelf picker, Read-Aloud toggle, and zero menu-entry reset.
   - [SillyStoryBuilderGame.jsx](../src/games/SillyStoryBuilderGame.jsx): Velvet puppet-theater stage, 18 custom comedy cartoon illustrations (all 12 originals including bathroom humor + 6 new additions), bubbling Mystery Cauldron waiting screen, randomized surprise twists, themed confetti/popcorn/bubble/toot reveals with humorous SFX, Replay Show & Read Aloud, and zero menu-entry reset.
-- [x] **Phonics Integration Documentation:** Published exact module, audio, progression, and UI interfaces in [docs/PHONICS_INTEGRATION.md](./PHONICS_INTEGRATION.md).
+- [x] **Phonics Integration Contract Published:** Documented module, audio, progression, and UI interfaces in [docs/PHONICS_INTEGRATION.md](./PHONICS_INTEGRATION.md).
 - [x] **Visual Screenshot QA & Fixes:** Inspected Playwright browser screenshots across desktop (`1280×800`) and mobile (`390×844`) and fixed:
   1. Drawing Pad template chip short labels (`Castle`, `Ocean`, `Space`, `Meadow`).
   2. Tic Tac Toe 3×3 `grid-rows-3` equal cell height fix + cheer bubble positioning below sticky header.
   3. Confetti/popcorn particle initial off-screen offset (`top: -56px` + `fill-mode: both`) so delayed particles never peek beneath the header.
+- [x] **Physical Two-Device Playtest Verification (13 / 13 PASSED) & Modernized Baseline Checkpointed (`8649681`):**
+  - Locked approved modernized baseline via annotated tag `baseline-modernized-v1` and branch `checkpoint/modernized-baseline` pushed to `origin`.
+
+---
+
+## 1A. Physical Two-Device Playtest Results (Approved Baseline `8649681`)
+
+All 13 physical two-device tests on the modernized Vercel preview passed:
+
+| # | Playtest Verification Area | Result |
+|---|---|---|
+| 1 | Home screen and game selection | **PASSED** |
+| 2 | Room creation and sharing | **PASSED** |
+| 3 | Race Tap multiplayer | **PASSED** |
+| 4 | Race Tap solo bot | **PASSED** |
+| 5 | Tic Tac Toe multiplayer | **PASSED** |
+| 6 | Tic Tac Toe solo bot | **PASSED** |
+| 7 | Drawing Pad simultaneous drawing and stickers | **PASSED** |
+| 8 | Story Time synchronized pages and interactions | **PASSED** |
+| 9 | Silly Story Builder synchronized selections and reveal | **PASSED** |
+| 10 | Sound effects and background music | **PASSED** |
+| 11 | Mobile layout and responsiveness | **PASSED** |
+| 12 | Reconnection and player recovery | **PASSED** |
+| 13 | Peekaboo removed from the menu | **PASSED** |
+
+---
+
+## 1B. Readiness for Puppy's Phonics Adventure Integration
+
+- SparklePlay is checkpointed and ready to integrate Codex's audited **Puppy's Phonics Adventure** package (30 adventures, 181 preserved recordings, 10 passing browser test suites).
+- Integration will branch cleanly from `baseline-modernized-v1` (`8649681`) once Codex's GitHub-accessible handoff is provided, following [docs/PHONICS_INTEGRATION.md](./PHONICS_INTEGRATION.md).
+- No phonics implementation or recreation has been started ahead of Codex's handoff.
 
 ---
 
