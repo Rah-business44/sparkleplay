@@ -1,0 +1,364 @@
+{
+  "commit": "8649681bbab382b04e81b41448f61c883dafb821",
+  "kind": "read-only source/module characterization; Audio mocked; not browser, Jest, Firebase, or E2E verification",
+  "tests": [
+    {
+      "name": "stable same-tab player ID",
+      "passed": true
+    },
+    {
+      "name": "transaction helper seats two players and rejects active third",
+      "passed": true
+    },
+    {
+      "name": "assigned seats remain truthy even when stale; occupancy is not liveness",
+      "passed": true
+    },
+    {
+      "name": "forced recovery changes seat identity without clearing room state",
+      "passed": true
+    },
+    {
+      "name": "phonics is teaser only; no active registry view or initialized slice",
+      "passed": true
+    },
+    {
+      "name": "recording helper returns no playback handle and creates overlapping players",
+      "passed": true
+    },
+    {
+      "name": "SFX disable does not stop already-playing recordings",
+      "passed": true
+    },
+    {
+      "name": "recording hook provides no phonics stop/cancel interface",
+      "passed": true
+    }
+  ],
+  "baselineCoreComparison": [
+    {
+      "name": "getOrCreatePlayerId",
+      "byteIdenticalFunction": true,
+      "sameIgnoringCommentsAndWhitespace": true
+    },
+    {
+      "name": "touchLocalTabHeartbeat",
+      "byteIdenticalFunction": true,
+      "sameIgnoringCommentsAndWhitespace": true
+    },
+    {
+      "name": "clearLocalTabHeartbeat",
+      "byteIdenticalFunction": true,
+      "sameIgnoringCommentsAndWhitespace": true
+    },
+    {
+      "name": "getMyPlayerSlot",
+      "byteIdenticalFunction": true,
+      "sameIgnoringCommentsAndWhitespace": true
+    },
+    {
+      "name": "getOtherPlayerSlot",
+      "byteIdenticalFunction": true,
+      "sameIgnoringCommentsAndWhitespace": true
+    },
+    {
+      "name": "isSeatStale",
+      "byteIdenticalFunction": false,
+      "sameIgnoringCommentsAndWhitespace": true
+    },
+    {
+      "name": "resolveSeatClaim",
+      "byteIdenticalFunction": false,
+      "sameIgnoringCommentsAndWhitespace": true
+    }
+  ],
+  "constants": {
+    "heartbeatMs": 15000,
+    "staleMs": 45000
+  },
+  "registry": [
+    {
+      "id": "raceTap",
+      "roomSliceKey": "raceTap"
+    },
+    {
+      "id": "tictactoe",
+      "roomSliceKey": "tictactoe"
+    },
+    {
+      "id": "drawing",
+      "roomSliceKey": "drawingLines"
+    },
+    {
+      "id": "storyTime",
+      "roomSliceKey": "storyTime"
+    },
+    {
+      "id": "storyBuilder",
+      "roomSliceKey": "storyGame"
+    }
+  ],
+  "verifiedTextBlobs": 52,
+  "blobChecks": [
+    {
+      "path": ".gitignore",
+      "sha": "ee9492c6ed3dae60441d7dacc768bed09aef841a",
+      "passed": true
+    },
+    {
+      "path": "docs/MODERNIZATION_PLAN.md",
+      "sha": "77bad6757344acddfc710bf80b056ae764c426ea",
+      "passed": true
+    },
+    {
+      "path": "docs/PHONICS_INTEGRATION.md",
+      "sha": "0824e62a4d812ccd7a3d9734d54edae7b9907019",
+      "passed": true
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "sha": "1fd09ee829825197450c9711256c71d24ae019dc",
+      "passed": true
+    },
+    {
+      "path": "package.json",
+      "sha": "d96f3a3aaca04bf9cde446c8b0d8dc36a576ba33",
+      "passed": true
+    },
+    {
+      "path": "public/assets/backgrounds/art_studio.webp",
+      "sha": "2f879a21b98c43bf335f480fc8e3f14eb5489444",
+      "passed": true
+    },
+    {
+      "path": "public/assets/backgrounds/garden_board.webp",
+      "sha": "3245346edb9f29f3cc11be86ed65df879357d55f",
+      "passed": true
+    },
+    {
+      "path": "public/assets/backgrounds/meadow_world.webp",
+      "sha": "bc33c2a37afd0d30665794ba59d86ee6c1484e66",
+      "passed": true
+    },
+    {
+      "path": "public/assets/backgrounds/theater_stage.webp",
+      "sha": "e897c8cd9f0fb9b146322647f3f734e6a4154682",
+      "passed": true
+    },
+    {
+      "path": "public/assets/backgrounds/track_candy.webp",
+      "sha": "3bf5aa439bbe54b3c09a8110b3a60741aa8d7035",
+      "passed": true
+    },
+    {
+      "path": "public/assets/backgrounds/track_meadow.webp",
+      "sha": "aa629473c88fd8c0a4ae0a4cc427a21c3bf6840b",
+      "passed": true
+    },
+    {
+      "path": "public/assets/backgrounds/track_starlight.webp",
+      "sha": "3a74abaf881b1e150454a68b0fb5870b7657d7e1",
+      "passed": true
+    },
+    {
+      "path": "public/assets/mascots/cauldron.png",
+      "sha": "f03e671303bc98ce10d26acd08ffb5a546e525d5",
+      "passed": true
+    },
+    {
+      "path": "public/assets/mascots/pip.png",
+      "sha": "73199e11258c671938b1c4f6d7db3008f09d833e",
+      "passed": true
+    },
+    {
+      "path": "public/assets/mascots/trophy.png",
+      "sha": "4b6f129b1fe8d315b087fa64aff3fe528c44d259",
+      "passed": true
+    },
+    {
+      "path": "public/assets/racers/bunny.png",
+      "sha": "cf1fd7035b3121500c3a3c3124c1732ca45d2894",
+      "passed": true
+    },
+    {
+      "path": "public/assets/racers/dino.png",
+      "sha": "5a457cc2c6321402ceffbfb309b6c5d9fd8fd4e4",
+      "passed": true
+    },
+    {
+      "path": "public/assets/racers/fox.png",
+      "sha": "635d777d2b665850a7b499495d66ac24c46f4738",
+      "passed": true
+    },
+    {
+      "path": "public/assets/racers/panda.png",
+      "sha": "d682b0ae503fefdde6fd12f6c076ff086226c2b9",
+      "passed": true
+    },
+    {
+      "path": "public/assets/racers/turtle.png",
+      "sha": "9401a0acc8438af6ae8e0ccaa5c8d16c560aa28d",
+      "passed": true
+    },
+    {
+      "path": "public/assets/racers/unicorn.png",
+      "sha": "db8de81901748e9b3ad740cef71bd5242e48abe6",
+      "passed": true
+    },
+    {
+      "path": "public/assets/stamps/butterfly.png",
+      "sha": "088eaab5aa9e5f338dca762d1e05b497c539e571",
+      "passed": true
+    },
+    {
+      "path": "public/assets/stamps/dino.png",
+      "sha": "2d9496da00c391bfed86dc232547d2353affa314",
+      "passed": true
+    },
+    {
+      "path": "public/assets/stamps/rainbow.png",
+      "sha": "2a06dc202735c2a39ad6b82d2f41ba551e8dee42",
+      "passed": true
+    },
+    {
+      "path": "public/assets/stamps/star.png",
+      "sha": "4d1da087a08a8eff65840e13b151a23dc4412b11",
+      "passed": true
+    },
+    {
+      "path": "public/assets/ttt/fox_x.png",
+      "sha": "bc1a0ed59be142747e7cbe19838ad9f357a89e7c",
+      "passed": true
+    },
+    {
+      "path": "public/assets/ttt/owl_o.png",
+      "sha": "b7dbcd8e5d499394848107af2e2ca1f89788848c",
+      "passed": true
+    },
+    {
+      "path": "public/assets/ttt/planet_o.png",
+      "sha": "e3034eee82988ca0cc4ea766349b206833376aed",
+      "passed": true
+    },
+    {
+      "path": "public/assets/ttt/rocket_x.png",
+      "sha": "b14f68e50c18fb90fe05e6643d7fc3e2dd7fb846",
+      "passed": true
+    },
+    {
+      "path": "public/index.html",
+      "sha": "68a20b227f9097f2207526ce388e58d054b084aa",
+      "passed": true
+    },
+    {
+      "path": "src/App.jsx",
+      "sha": "6341ddcbf6989f7bf2690132cedf54245767b0a8",
+      "passed": true
+    },
+    {
+      "path": "src/audio/soundEngine.js",
+      "sha": "a8229cd89a5e3822bfc394bab3eadef68959cc36",
+      "passed": true
+    },
+    {
+      "path": "src/components/GameHubView.jsx",
+      "sha": "786b5f9100960ea6cd80eb17782cf0255ba6ac82",
+      "passed": true
+    },
+    {
+      "path": "src/components/Header.jsx",
+      "sha": "e0c5753ede53abc92c7bc7e1d2d4c1a133eee81d",
+      "passed": true
+    },
+    {
+      "path": "src/components/LobbyView.jsx",
+      "sha": "ceb721532ef8b6f63217a434d2eac8de6f31c846",
+      "passed": true
+    },
+    {
+      "path": "src/components/ParticleLayer.jsx",
+      "sha": "1c5bed03e431ef9c7f4c9666e4c35b7e4ec12521",
+      "passed": true
+    },
+    {
+      "path": "src/components/SeatRecoveryBanner.jsx",
+      "sha": "510d1eb4b1494a8b7e3396f555bb1da1283af69b",
+      "passed": true
+    },
+    {
+      "path": "src/components/StorybookArt.jsx",
+      "sha": "86aa3567bf31b2e9092c9caa3c5c2b894939cfac",
+      "passed": true
+    },
+    {
+      "path": "src/components/VictoryModal.jsx",
+      "sha": "faa665550c6bfeb596d1b9157f25d72a67a1e38d",
+      "passed": true
+    },
+    {
+      "path": "src/context/PreferencesContext.jsx",
+      "sha": "1d9f8206e1f5f0e703889aa3d9b94cd233584681",
+      "passed": true
+    },
+    {
+      "path": "src/firebase.js",
+      "sha": "4a4289ac8ca67f86872cfb1e1548a76ac550e08c",
+      "passed": true
+    },
+    {
+      "path": "src/games.js",
+      "sha": "3cc476ce1af8cc3a6e24ffe63048aa97fca2cf95",
+      "passed": true
+    },
+    {
+      "path": "src/games/DrawingPadGame.jsx",
+      "sha": "5cd376dd46c65f2ae3d34b0aee6467cabd2ea9ae",
+      "passed": true
+    },
+    {
+      "path": "src/games/RaceTapGame.jsx",
+      "sha": "55833448bfbbbbea4efaa226e020f81e146259c8",
+      "passed": true
+    },
+    {
+      "path": "src/games/SillyStoryBuilderGame.jsx",
+      "sha": "a539cf51bcc274913bd9121022b795239d5c85f2",
+      "passed": true
+    },
+    {
+      "path": "src/games/StoryTimeGame.jsx",
+      "sha": "bfbf6ec80444813a34ab16fad74e8f4e425136c3",
+      "passed": true
+    },
+    {
+      "path": "src/games/TicTacToeGame.jsx",
+      "sha": "c3ac862114211353eebbe401268bed130b5d9817",
+      "passed": true
+    },
+    {
+      "path": "src/index.js",
+      "sha": "64c36ab7e339488ebbd3666c7020143365d0985a",
+      "passed": true
+    },
+    {
+      "path": "src/legacy/PeekabooArchive.jsx",
+      "sha": "f0652db03578ad70d3fefb51c5b84322662cb690",
+      "passed": true
+    },
+    {
+      "path": "src/multiplayer.js",
+      "sha": "a2221c1f1ccea5bdcd78e39c4095916ebe34f8bd",
+      "passed": true
+    },
+    {
+      "path": "src/multiplayer.test.js",
+      "sha": "e9ec3d59bb2eb7a12acd8c761eefd3fcbe71c562",
+      "passed": true
+    },
+    {
+      "path": "src/styles/animations.css",
+      "sha": "da95b0bbbe92377cdf99ae3dc1154722a694ef28",
+      "passed": true
+    }
+  ]
+}

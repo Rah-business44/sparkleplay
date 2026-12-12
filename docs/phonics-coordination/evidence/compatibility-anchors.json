@@ -1,0 +1,176 @@
+[
+  {
+    "file": "src/App.jsx",
+    "line": 60,
+    "needle": "const roomDocRef =",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/App.jsx#L60"
+  },
+  {
+    "file": "src/App.jsx",
+    "line": 209,
+    "needle": "const unsubscribe = onSnapshot(",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/App.jsx#L209"
+  },
+  {
+    "file": "src/App.jsx",
+    "line": 237,
+    "needle": "const bothPlayersJoined =",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/App.jsx#L237"
+  },
+  {
+    "file": "src/App.jsx",
+    "line": 176,
+    "needle": "if (!data.raceTap)",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/App.jsx#L176"
+  },
+  {
+    "file": "src/App.jsx",
+    "line": 243,
+    "needle": "const needsBackfill =",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/App.jsx#L243"
+  },
+  {
+    "file": "src/App.jsx",
+    "line": 402,
+    "needle": "onSelectGame={setView}",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/App.jsx#L402"
+  },
+  {
+    "file": "src/App.jsx",
+    "line": 408,
+    "needle": "<RaceTapGame",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/App.jsx#L408"
+  },
+  {
+    "file": "src/games.js",
+    "line": 570,
+    "needle": "export const GAME_REGISTRY",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/games.js#L570"
+  },
+  {
+    "file": "src/games.js",
+    "line": 637,
+    "needle": "export const UPCOMING_INTEGRATIONS",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/games.js#L637"
+  },
+  {
+    "file": "src/games.js",
+    "line": 647,
+    "needle": "export const VALID_GAME_VIEWS",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/games.js#L647"
+  },
+  {
+    "file": "src/multiplayer.js",
+    "line": 14,
+    "needle": "export const HEARTBEAT_INTERVAL_MS",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/multiplayer.js#L14"
+  },
+  {
+    "file": "src/multiplayer.js",
+    "line": 15,
+    "needle": "export const SEAT_STALE_MS",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/multiplayer.js#L15"
+  },
+  {
+    "file": "src/multiplayer.js",
+    "line": 236,
+    "needle": "export const createInitialRoomState",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/multiplayer.js#L236"
+  },
+  {
+    "file": "src/multiplayer.js",
+    "line": 310,
+    "needle": "export const resolveSeatClaim",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/multiplayer.js#L310"
+  },
+  {
+    "file": "src/audio/soundEngine.js",
+    "line": 42,
+    "needle": "setSfxEnabled(enabled)",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/audio/soundEngine.js#L42"
+  },
+  {
+    "file": "src/audio/soundEngine.js",
+    "line": 373,
+    "needle": "speakText(text",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/audio/soundEngine.js#L373"
+  },
+  {
+    "file": "src/audio/soundEngine.js",
+    "line": 401,
+    "needle": "playAudioUrl(url",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/audio/soundEngine.js#L401"
+  },
+  {
+    "file": "src/context/PreferencesContext.jsx",
+    "line": 4,
+    "needle": "const PREFS_STORAGE_KEY",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/context/PreferencesContext.jsx#L4"
+  },
+  {
+    "file": "src/context/PreferencesContext.jsx",
+    "line": 20,
+    "needle": "calmMode: prefersReduced",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/context/PreferencesContext.jsx#L20"
+  },
+  {
+    "file": "src/context/PreferencesContext.jsx",
+    "line": 123,
+    "needle": "<div className={prefs.calmMode",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/src/context/PreferencesContext.jsx#L123"
+  },
+  {
+    "file": "public/index.html",
+    "line": 7,
+    "needle": "maximum-scale=1",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/public/index.html#L7"
+  },
+  {
+    "file": "public/index.html",
+    "line": 16,
+    "needle": "fonts.googleapis.com",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/public/index.html#L16"
+  },
+  {
+    "file": "public/index.html",
+    "line": 24,
+    "needle": "cdn.tailwindcss.com",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/public/index.html#L24"
+  },
+  {
+    "file": "docs/PHONICS_INTEGRATION.md",
+    "line": 59,
+    "needle": "levelId:",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/docs/PHONICS_INTEGRATION.md#L59"
+  },
+  {
+    "file": "docs/PHONICS_INTEGRATION.md",
+    "line": 72,
+    "needle": "sparkleplay:phonics:progress:v1",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/docs/PHONICS_INTEGRATION.md#L72"
+  },
+  {
+    "file": "docs/PHONICS_INTEGRATION.md",
+    "line": 85,
+    "needle": "soundEngine.playAudioUrl",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/docs/PHONICS_INTEGRATION.md#L85"
+  },
+  {
+    "file": "docs/PHONICS_INTEGRATION.md",
+    "line": 92,
+    "needle": "speakText(",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/docs/PHONICS_INTEGRATION.md#L92"
+  },
+  {
+    "file": "docs/MODERNIZATION_PLAN.md",
+    "line": 163,
+    "needle": "GameShellContext",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/docs/MODERNIZATION_PLAN.md#L163"
+  },
+  {
+    "file": "docs/MODERNIZATION_PLAN.md",
+    "line": 169,
+    "needle": "backfills registered game slices generically",
+    "url": "https://github.com/Rah-business44/sparkleplay/blob/8649681bbab382b04e81b41448f61c883dafb821/docs/MODERNIZATION_PLAN.md#L169"
+  }
+]

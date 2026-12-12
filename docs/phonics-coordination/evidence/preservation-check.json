@@ -1,0 +1,117 @@
+{
+  "phonicsRelease": "86e06b55e038304e39fc5a53",
+  "siteFilesVerified": 406,
+  "recordingsVerified": 181,
+  "mismatches": [],
+  "wordRows": [
+    {
+      "id": "CAT",
+      "present": true
+    },
+    {
+      "id": "PIG",
+      "present": true
+    },
+    {
+      "id": "SUN",
+      "present": true
+    },
+    {
+      "id": "DOG",
+      "present": true
+    },
+    {
+      "id": "BUG",
+      "present": true
+    },
+    {
+      "id": "BAT",
+      "present": true
+    },
+    {
+      "id": "HAT",
+      "present": true
+    },
+    {
+      "id": "MAT",
+      "present": true
+    },
+    {
+      "id": "BAG",
+      "present": true
+    },
+    {
+      "id": "CAP",
+      "present": true
+    },
+    {
+      "id": "BED",
+      "present": true
+    },
+    {
+      "id": "HEN",
+      "present": true
+    },
+    {
+      "id": "PEN",
+      "present": true
+    },
+    {
+      "id": "WEB",
+      "present": true
+    },
+    {
+      "id": "BIB",
+      "present": true
+    },
+    {
+      "id": "PIN",
+      "present": true
+    },
+    {
+      "id": "LID",
+      "present": true
+    },
+    {
+      "id": "FISH",
+      "present": true
+    },
+    {
+      "id": "LOG",
+      "present": true
+    },
+    {
+      "id": "MOP",
+      "present": true
+    },
+    {
+      "id": "POT",
+      "present": true
+    },
+    {
+      "id": "FOX",
+      "present": true
+    },
+    {
+      "id": "CUP",
+      "present": true
+    },
+    {
+      "id": "BUS",
+      "present": true
+    },
+    {
+      "id": "MUD",
+      "present": true
+    }
+  ],
+  "letterRows": [
+    "Sound Garden",
+    "Echo Cave",
+    "Sound Slingshot",
+    "Meadow Letter Catch",
+    "River Rescue"
+  ],
+  "brokenDocumentLinks": [],
+  "passed": true
+}

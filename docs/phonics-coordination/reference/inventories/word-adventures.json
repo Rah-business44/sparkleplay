@@ -1,0 +1,4677 @@
+[
+  {
+    "word": "CAT",
+    "letters": [
+      "c",
+      "a",
+      "t"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/c.mp3",
+        "text": "kuh",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/a-short.mp3",
+        "text": "ah",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/t.mp3",
+        "text": "tuh",
+        "kind": "phoneme",
+        "duration": 0.48
+      }
+    ],
+    "image": "assets/words/cat.png",
+    "choices": [
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "pig",
+        "image": "assets/words/pig.png",
+        "label": "pig"
+      }
+    ],
+    "gameType": "moving-tap",
+    "gamePrompt": "Roll, chase, then ring kitty’s bell!",
+    "targetImage": "assets/words/cat.png",
+    "gameItems": [
+      {
+        "image": "assets/games/yarn.svg",
+        "label": "Yarn ball"
+      },
+      {
+        "image": "assets/games/yarn.svg",
+        "label": "Yarn ball"
+      },
+      {
+        "image": "assets/games/yarn.svg",
+        "label": "Yarn ball"
+      }
+    ],
+    "cheerText": "Purr! Cat loves yarn!",
+    "enabled": true,
+    "ready": true,
+    "legacy": true,
+    "phonemes": {
+      "c": "assets/audio/phonemes/c.mp3",
+      "a": "assets/audio/phonemes/a-short.mp3",
+      "t": "assets/audio/phonemes/t.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/cat-1.mp3",
+        "kind": "blend",
+        "text": "kuh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/cat-2.mp3",
+        "kind": "blend",
+        "text": "kah",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/cat-3.mp3",
+        "kind": "blend",
+        "text": "cat",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/cat.mp3",
+    "audio": {
+      "src": "assets/audio/words/cat.mp3",
+      "kind": "word",
+      "text": "cat",
+      "duration": 0.75
+    },
+    "background": null,
+    "gameTitle": "Yarn party",
+    "gameSettings": {
+      "count": 5,
+      "cue": "☝ ↔ ✦",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/cat.png",
+        "label": "CAT"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/c.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/cat-1.mp3",
+      "assets/audio/blends/cat-2.mp3",
+      "assets/audio/blends/cat-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/cat-1.mp3",
+        "kind": "blend",
+        "text": "kuh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/cat-2.mp3",
+        "kind": "blend",
+        "text": "kah",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/cat-3.mp3",
+        "kind": "blend",
+        "text": "cat",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/words/pig.png",
+      "assets/games/yarn.svg",
+      "assets/audio/phonemes/c.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3",
+      "assets/audio/blends/cat-1.mp3",
+      "assets/audio/blends/cat-2.mp3",
+      "assets/audio/blends/cat-3.mp3",
+      "assets/audio/words/cat.mp3",
+      "assets/scenes/cat.svg",
+      "assets/rewards/cat.svg"
+    ],
+    "adventure": {
+      "title": "Yarn party",
+      "theme": "room",
+      "prompt": "Roll, chase, then ring kitty’s bell!",
+      "finale": "Ring the bell!",
+      "kind": "bell",
+      "scene": "assets/scenes/cat.svg",
+      "rounds": 5,
+      "reward": "assets/rewards/cat.svg"
+    }
+  },
+  {
+    "word": "PIG",
+    "letters": [
+      "p",
+      "i",
+      "g"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/p.mp3",
+        "text": "puh",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/i-short.mp3",
+        "text": "ih",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/g.mp3",
+        "text": "guh",
+        "kind": "phoneme",
+        "duration": 0.48
+      }
+    ],
+    "image": "assets/words/pig.png",
+    "choices": [
+      {
+        "id": "pig",
+        "image": "assets/words/pig.png",
+        "label": "pig"
+      },
+      {
+        "id": "bug",
+        "image": "assets/words/bug.png",
+        "label": "bug"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "tap-pop",
+    "gamePrompt": "Splash the puddles. Make piggy a muddy masterpiece!",
+    "targetImage": "assets/words/pig.png",
+    "gameItems": [
+      {
+        "image": "assets/games/mud.svg",
+        "label": "Mud puddle"
+      },
+      {
+        "image": "assets/games/mud.svg",
+        "label": "Mud puddle"
+      },
+      {
+        "image": "assets/games/mud.svg",
+        "label": "Mud puddle"
+      }
+    ],
+    "cheerText": "Oink oink! Pig loves mud!",
+    "enabled": true,
+    "ready": true,
+    "legacy": true,
+    "phonemes": {
+      "p": "assets/audio/phonemes/p.mp3",
+      "i": "assets/audio/phonemes/i-short.mp3",
+      "g": "assets/audio/phonemes/g.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/pig-1.mp3",
+        "kind": "blend",
+        "text": "puh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pig-2.mp3",
+        "kind": "blend",
+        "text": "pih",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pig-3.mp3",
+        "kind": "blend",
+        "text": "pig",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/pig.mp3",
+    "audio": {
+      "src": "assets/audio/words/pig.mp3",
+      "kind": "word",
+      "text": "pig",
+      "duration": 0.75
+    },
+    "background": null,
+    "gameTitle": "Piggy splash park",
+    "gameSettings": {
+      "count": 5,
+      "cue": "☝ ●",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/pig.png",
+        "label": "PIG"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/g.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/pig-1.mp3",
+      "assets/audio/blends/pig-2.mp3",
+      "assets/audio/blends/pig-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/pig-1.mp3",
+        "kind": "blend",
+        "text": "puh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pig-2.mp3",
+        "kind": "blend",
+        "text": "pih",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pig-3.mp3",
+        "kind": "blend",
+        "text": "pig",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/pig.png",
+      "assets/words/bug.png",
+      "assets/words/dog.png",
+      "assets/games/mud.svg",
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/g.mp3",
+      "assets/audio/blends/pig-1.mp3",
+      "assets/audio/blends/pig-2.mp3",
+      "assets/audio/blends/pig-3.mp3",
+      "assets/audio/words/pig.mp3",
+      "assets/scenes/pig.svg",
+      "assets/rewards/pig.svg"
+    ],
+    "adventure": {
+      "title": "Piggy splash park",
+      "theme": "farm",
+      "prompt": "Splash the puddles. Make piggy a muddy masterpiece!",
+      "finale": "Give piggy a shower!",
+      "kind": "shower",
+      "scene": "assets/scenes/pig.svg",
+      "rounds": 5,
+      "reward": "assets/rewards/pig.svg"
+    }
+  },
+  {
+    "word": "SUN",
+    "letters": [
+      "s",
+      "u",
+      "n"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/s.mp3",
+        "text": "sss",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/u-short.mp3",
+        "text": "uh",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/n.mp3",
+        "text": "nnn",
+        "kind": "phoneme",
+        "duration": 0.48
+      }
+    ],
+    "image": "assets/words/sun.png",
+    "choices": [
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "bug",
+        "image": "assets/words/bug.png",
+        "label": "bug"
+      },
+      {
+        "id": "sun",
+        "image": "assets/words/sun.png",
+        "label": "sun"
+      }
+    ],
+    "gameType": "swipe-clean",
+    "gamePrompt": "Sweep away the clouds and wake the rainbow!",
+    "targetImage": "assets/words/sun.png",
+    "gameItems": [
+      {
+        "image": "assets/games/cloud.svg",
+        "label": "Cloud"
+      },
+      {
+        "image": "assets/games/cloud.svg",
+        "label": "Cloud"
+      },
+      {
+        "image": "assets/games/cloud.svg",
+        "label": "Cloud"
+      }
+    ],
+    "cheerText": "Hooray! The warm sun is shining!",
+    "enabled": true,
+    "ready": true,
+    "legacy": true,
+    "phonemes": {
+      "s": "assets/audio/phonemes/s.mp3",
+      "u": "assets/audio/phonemes/u-short.mp3",
+      "n": "assets/audio/phonemes/n.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/sun-1.mp3",
+        "kind": "blend",
+        "text": "sss",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/sun-2.mp3",
+        "kind": "blend",
+        "text": "suh",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/sun-3.mp3",
+        "kind": "blend",
+        "text": "sun",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/sun.mp3",
+    "audio": {
+      "src": "assets/audio/words/sun.mp3",
+      "kind": "word",
+      "text": "sun",
+      "duration": 0.75
+    },
+    "background": null,
+    "gameTitle": "Sunshine rescue",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ⟷",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/sun.png",
+        "label": "SUN"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/s.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/n.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/sun-1.mp3",
+      "assets/audio/blends/sun-2.mp3",
+      "assets/audio/blends/sun-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/sun-1.mp3",
+        "kind": "blend",
+        "text": "sss",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/sun-2.mp3",
+        "kind": "blend",
+        "text": "suh",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/sun-3.mp3",
+        "kind": "blend",
+        "text": "sun",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/sun.png",
+      "assets/words/cat.png",
+      "assets/words/bug.png",
+      "assets/games/cloud.svg",
+      "assets/audio/phonemes/s.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/n.mp3",
+      "assets/audio/blends/sun-1.mp3",
+      "assets/audio/blends/sun-2.mp3",
+      "assets/audio/blends/sun-3.mp3",
+      "assets/audio/words/sun.mp3",
+      "assets/scenes/sun.svg",
+      "assets/rewards/sun.svg"
+    ],
+    "adventure": {
+      "title": "Sunshine rescue",
+      "theme": "sky",
+      "prompt": "Sweep away the clouds and wake the rainbow!",
+      "finale": "Wake the rainbow!",
+      "kind": "rainbow",
+      "scene": "assets/scenes/sun.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/sun.svg"
+    }
+  },
+  {
+    "word": "DOG",
+    "letters": [
+      "d",
+      "o",
+      "g"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/d.mp3",
+        "text": "duh",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/o-short.mp3",
+        "text": "ah",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/g.mp3",
+        "text": "guh",
+        "kind": "phoneme",
+        "duration": 0.48
+      }
+    ],
+    "image": "assets/words/dog.png",
+    "choices": [
+      {
+        "id": "sun",
+        "image": "assets/words/sun.png",
+        "label": "sun"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      },
+      {
+        "id": "pig",
+        "image": "assets/words/pig.png",
+        "label": "pig"
+      }
+    ],
+    "gameType": "launcher",
+    "gamePrompt": "Pull back. Toss bones into puppy’s picnic!",
+    "targetImage": "assets/words/dog.png",
+    "gameItems": [
+      {
+        "image": "assets/games/bone.svg",
+        "label": "Bone"
+      },
+      {
+        "image": "assets/games/bone.svg",
+        "label": "Bone"
+      },
+      {
+        "image": "assets/games/bone.svg",
+        "label": "Bone"
+      }
+    ],
+    "cheerText": "Woof woof! Happy puppy!",
+    "enabled": true,
+    "ready": true,
+    "legacy": true,
+    "phonemes": {
+      "d": "assets/audio/phonemes/d.mp3",
+      "o": "assets/audio/phonemes/o-short.mp3",
+      "g": "assets/audio/phonemes/g.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/dog-1.mp3",
+        "kind": "blend",
+        "text": "duh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/dog-2.mp3",
+        "kind": "blend",
+        "text": "dah",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/dog-3.mp3",
+        "kind": "blend",
+        "text": "dog",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/dog.mp3",
+    "audio": {
+      "src": "assets/audio/words/dog.mp3",
+      "kind": "word",
+      "text": "dog",
+      "duration": 0.75
+    },
+    "background": null,
+    "gameTitle": "Puppy fetch festival",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ↙ ↗",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/dog.png",
+        "label": "DOG"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/d.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/g.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/dog-1.mp3",
+      "assets/audio/blends/dog-2.mp3",
+      "assets/audio/blends/dog-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/dog-1.mp3",
+        "kind": "blend",
+        "text": "duh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/dog-2.mp3",
+        "kind": "blend",
+        "text": "dah",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/dog-3.mp3",
+        "kind": "blend",
+        "text": "dog",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/dog.png",
+      "assets/words/sun.png",
+      "assets/words/pig.png",
+      "assets/games/bone.svg",
+      "assets/audio/phonemes/d.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/g.mp3",
+      "assets/audio/blends/dog-1.mp3",
+      "assets/audio/blends/dog-2.mp3",
+      "assets/audio/blends/dog-3.mp3",
+      "assets/audio/words/dog.mp3",
+      "assets/scenes/dog.svg",
+      "assets/rewards/dog.svg"
+    ],
+    "adventure": {
+      "title": "Puppy fetch festival",
+      "theme": "park",
+      "prompt": "Pull back. Toss bones into puppy’s picnic!",
+      "finale": "Give puppy a high-five!",
+      "kind": "paw",
+      "scene": "assets/scenes/dog.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/dog.svg"
+    }
+  },
+  {
+    "word": "BUG",
+    "letters": [
+      "b",
+      "u",
+      "g"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "text": "buh",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/u-short.mp3",
+        "text": "uh",
+        "kind": "phoneme",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/g.mp3",
+        "text": "guh",
+        "kind": "phoneme",
+        "duration": 0.48
+      }
+    ],
+    "image": "assets/words/bug.png",
+    "choices": [
+      {
+        "id": "bug",
+        "image": "assets/words/bug.png",
+        "label": "bug"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "sun",
+        "image": "assets/words/sun.png",
+        "label": "sun"
+      }
+    ],
+    "gameType": "maze",
+    "gamePrompt": "Follow the winding trail. Help the garden bloom!",
+    "targetImage": "assets/games/flower.svg",
+    "gameItems": [
+      {
+        "image": "assets/words/bug.png",
+        "label": "Ladybug"
+      },
+      {
+        "image": "assets/words/bug.png",
+        "label": "Ladybug"
+      },
+      {
+        "image": "assets/words/bug.png",
+        "label": "Ladybug"
+      }
+    ],
+    "cheerText": "Happy flowers. Happy little bugs!",
+    "enabled": true,
+    "ready": true,
+    "legacy": true,
+    "phonemes": {
+      "b": "assets/audio/phonemes/b.mp3",
+      "u": "assets/audio/phonemes/u-short.mp3",
+      "g": "assets/audio/phonemes/g.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/bug-1.mp3",
+        "kind": "blend",
+        "text": "buh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bug-2.mp3",
+        "kind": "blend",
+        "text": "buh",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bug-3.mp3",
+        "kind": "blend",
+        "text": "bug",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/bug.mp3",
+    "audio": {
+      "src": "assets/audio/words/bug.mp3",
+      "kind": "word",
+      "text": "bug",
+      "duration": 0.75
+    },
+    "background": null,
+    "gameTitle": "Blooming garden trail",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ · · →",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true,
+      "route": [
+        {
+          "x": 12,
+          "y": 70
+        },
+        {
+          "x": 28,
+          "y": 49
+        },
+        {
+          "x": 43,
+          "y": 68
+        },
+        {
+          "x": 59,
+          "y": 35
+        },
+        {
+          "x": 75,
+          "y": 55
+        },
+        {
+          "x": 86,
+          "y": 28
+        }
+      ]
+    },
+    "targets": [
+      {
+        "image": "assets/games/flower.svg",
+        "label": "BUG"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/g.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/bug-1.mp3",
+      "assets/audio/blends/bug-2.mp3",
+      "assets/audio/blends/bug-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/bug-1.mp3",
+        "kind": "blend",
+        "text": "buh",
+        "rate": 0.6,
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bug-2.mp3",
+        "kind": "blend",
+        "text": "buh",
+        "rate": 0.6,
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bug-3.mp3",
+        "kind": "blend",
+        "text": "bug",
+        "rate": 0.6,
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/bug.png",
+      "assets/words/cat.png",
+      "assets/words/sun.png",
+      "assets/games/flower.svg",
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/g.mp3",
+      "assets/audio/blends/bug-1.mp3",
+      "assets/audio/blends/bug-2.mp3",
+      "assets/audio/blends/bug-3.mp3",
+      "assets/audio/words/bug.mp3",
+      "assets/scenes/bug.svg",
+      "assets/rewards/bug.svg"
+    ],
+    "adventure": {
+      "title": "Blooming garden trail",
+      "theme": "garden",
+      "prompt": "Follow the winding trail. Help the garden bloom!",
+      "finale": "Open the giant flower!",
+      "kind": "flower",
+      "scene": "assets/scenes/bug.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/bug.svg"
+    }
+  },
+  {
+    "word": "BAT",
+    "letters": [
+      "b",
+      "a",
+      "t"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/a-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/t.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "b": "assets/audio/phonemes/b.mp3",
+      "a": "assets/audio/phonemes/a-short.mp3",
+      "t": "assets/audio/phonemes/t.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/bat-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bat-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bat-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/bat.mp3",
+    "audio": {
+      "src": "assets/audio/words/bat.mp3",
+      "kind": "word",
+      "text": "bat",
+      "duration": 0.75
+    },
+    "image": "assets/words/bat.png",
+    "choices": [
+      {
+        "id": "bat",
+        "image": "assets/words/bat.png",
+        "label": "bat"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "catcher",
+    "gamePrompt": "Glide across the moonlit sky. Catch glowing insects!",
+    "gameItems": [
+      {
+        "image": "assets/games/bat-insect.svg",
+        "label": "insect",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bat-insect.svg",
+        "label": "insect",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bat-insect.svg",
+        "label": "insect",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/bat.png",
+    "gameTargets": null,
+    "cheerText": "You did it! BAT!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Firefly night flight",
+    "gameSettings": {
+      "count": 5,
+      "cue": "☝ ↔ ↓",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/bat.png",
+        "label": "BAT"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/bat-1.mp3",
+      "assets/audio/blends/bat-2.mp3",
+      "assets/audio/blends/bat-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/bat-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bat-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bat-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/bat.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/bat-insect.svg",
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3",
+      "assets/audio/blends/bat-1.mp3",
+      "assets/audio/blends/bat-2.mp3",
+      "assets/audio/blends/bat-3.mp3",
+      "assets/audio/words/bat.mp3",
+      "assets/scenes/bat.svg",
+      "assets/rewards/bat.svg"
+    ],
+    "adventure": {
+      "title": "Firefly night flight",
+      "theme": "night",
+      "prompt": "Glide across the moonlit sky. Catch glowing insects!",
+      "finale": "Light up the night!",
+      "kind": "moon",
+      "scene": "assets/scenes/bat.svg",
+      "rounds": 5,
+      "reward": "assets/rewards/bat.svg"
+    }
+  },
+  {
+    "word": "HAT",
+    "letters": [
+      "h",
+      "a",
+      "t"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/h.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/a-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/t.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "h": "assets/audio/phonemes/h.mp3",
+      "a": "assets/audio/phonemes/a-short.mp3",
+      "t": "assets/audio/phonemes/t.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/hat-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/hat-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/hat-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/hat.mp3",
+    "audio": {
+      "src": "assets/audio/words/hat.mp3",
+      "kind": "word",
+      "text": "hat",
+      "duration": 0.75
+    },
+    "image": "assets/words/hat.png",
+    "choices": [
+      {
+        "id": "hat",
+        "image": "assets/words/hat.png",
+        "label": "hat"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "launcher",
+    "gamePrompt": "Toss stars into the magic hat!",
+    "gameItems": [
+      {
+        "image": "assets/games/hat-star.svg",
+        "label": "star",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/hat-star.svg",
+        "label": "star",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/hat-star.svg",
+        "label": "star",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/hat.png",
+    "gameTargets": null,
+    "cheerText": "You did it! HAT!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Starlight magic show",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ↙ ↗",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/hat.png",
+        "label": "HAT"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/h.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/hat-1.mp3",
+      "assets/audio/blends/hat-2.mp3",
+      "assets/audio/blends/hat-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/hat-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/hat-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/hat-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/hat.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/hat-star.svg",
+      "assets/audio/phonemes/h.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3",
+      "assets/audio/blends/hat-1.mp3",
+      "assets/audio/blends/hat-2.mp3",
+      "assets/audio/blends/hat-3.mp3",
+      "assets/audio/words/hat.mp3",
+      "assets/scenes/hat.svg",
+      "assets/rewards/hat.svg"
+    ],
+    "adventure": {
+      "title": "Starlight magic show",
+      "theme": "stage",
+      "prompt": "Toss stars into the magic hat!",
+      "finale": "Do a magic trick!",
+      "kind": "magic",
+      "scene": "assets/scenes/hat.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/hat.svg"
+    }
+  },
+  {
+    "word": "MAT",
+    "letters": [
+      "m",
+      "a",
+      "t"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/m.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/a-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/t.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "m": "assets/audio/phonemes/m.mp3",
+      "a": "assets/audio/phonemes/a-short.mp3",
+      "t": "assets/audio/phonemes/t.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/mat-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/mat-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/mat-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/mat.mp3",
+    "audio": {
+      "src": "assets/audio/words/mat.mp3",
+      "kind": "word",
+      "text": "mat",
+      "duration": 0.75
+    },
+    "image": "assets/words/mat.png",
+    "choices": [
+      {
+        "id": "mat",
+        "image": "assets/words/mat.png",
+        "label": "mat"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "maze",
+    "gamePrompt": "Guide the toy along the twisty playroom trail!",
+    "gameItems": [
+      {
+        "image": "assets/games/mat-toy.svg",
+        "label": "toy",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/mat-toy.svg",
+        "label": "toy",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/mat-toy.svg",
+        "label": "toy",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/mat.png",
+    "gameTargets": null,
+    "cheerText": "You did it! MAT!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Toy tidy adventure",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ · · →",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true,
+      "route": [
+        {
+          "x": 12,
+          "y": 70
+        },
+        {
+          "x": 28,
+          "y": 49
+        },
+        {
+          "x": 43,
+          "y": 68
+        },
+        {
+          "x": 59,
+          "y": 35
+        },
+        {
+          "x": 75,
+          "y": 55
+        },
+        {
+          "x": 86,
+          "y": 28
+        }
+      ]
+    },
+    "targets": [
+      {
+        "image": "assets/words/mat.png",
+        "label": "MAT"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/m.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/mat-1.mp3",
+      "assets/audio/blends/mat-2.mp3",
+      "assets/audio/blends/mat-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/mat-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/mat-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/mat-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/mat.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/mat-toy.svg",
+      "assets/audio/phonemes/m.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/t.mp3",
+      "assets/audio/blends/mat-1.mp3",
+      "assets/audio/blends/mat-2.mp3",
+      "assets/audio/blends/mat-3.mp3",
+      "assets/audio/words/mat.mp3",
+      "assets/scenes/mat.svg",
+      "assets/rewards/mat.svg"
+    ],
+    "adventure": {
+      "title": "Toy tidy adventure",
+      "theme": "room",
+      "prompt": "Guide the toy along the twisty playroom trail!",
+      "finale": "Bounce on the mat!",
+      "kind": "bounce",
+      "scene": "assets/scenes/mat.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/mat.svg"
+    }
+  },
+  {
+    "word": "BAG",
+    "letters": [
+      "b",
+      "a",
+      "g"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/a-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/g.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "b": "assets/audio/phonemes/b.mp3",
+      "a": "assets/audio/phonemes/a-short.mp3",
+      "g": "assets/audio/phonemes/g.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/bag-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bag-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bag-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/bag.mp3",
+    "audio": {
+      "src": "assets/audio/words/bag.mp3",
+      "kind": "word",
+      "text": "bag",
+      "duration": 0.75
+    },
+    "image": "assets/words/bag.png",
+    "choices": [
+      {
+        "id": "bag",
+        "image": "assets/words/bag.png",
+        "label": "bag"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "catcher",
+    "gamePrompt": "Slide the bag. Catch a rainbow apple picnic!",
+    "gameItems": [
+      {
+        "image": "assets/games/bag-apple.svg",
+        "label": "apple",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bag-apple.svg",
+        "label": "apple",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bag-apple.svg",
+        "label": "apple",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/bag.png",
+    "gameTargets": null,
+    "cheerText": "You did it! BAG!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Apple orchard picnic",
+    "gameSettings": {
+      "count": 5,
+      "cue": "☝ ↔ ↓",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/bag.png",
+        "label": "BAG"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/g.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/bag-1.mp3",
+      "assets/audio/blends/bag-2.mp3",
+      "assets/audio/blends/bag-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/bag-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bag-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bag-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/bag.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/bag-apple.svg",
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/g.mp3",
+      "assets/audio/blends/bag-1.mp3",
+      "assets/audio/blends/bag-2.mp3",
+      "assets/audio/blends/bag-3.mp3",
+      "assets/audio/words/bag.mp3",
+      "assets/scenes/bag.svg",
+      "assets/rewards/bag.svg"
+    ],
+    "adventure": {
+      "title": "Apple orchard picnic",
+      "theme": "orchard",
+      "prompt": "Slide the bag. Catch a rainbow apple picnic!",
+      "finale": "Open the picnic!",
+      "kind": "picnic",
+      "scene": "assets/scenes/bag.svg",
+      "rounds": 5,
+      "reward": "assets/rewards/bag.svg"
+    }
+  },
+  {
+    "word": "CAP",
+    "letters": [
+      "c",
+      "a",
+      "p"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/c.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/a-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/p.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "c": "assets/audio/phonemes/c.mp3",
+      "a": "assets/audio/phonemes/a-short.mp3",
+      "p": "assets/audio/phonemes/p.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/cap-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/cap-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/cap-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/cap.mp3",
+    "audio": {
+      "src": "assets/audio/words/cap.mp3",
+      "kind": "word",
+      "text": "cap",
+      "duration": 0.75
+    },
+    "image": "assets/words/cap.png",
+    "choices": [
+      {
+        "id": "cap",
+        "image": "assets/words/cap.png",
+        "label": "cap"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "decorate-select",
+    "gamePrompt": "Choose colorful patches. Make your own cap!",
+    "gameItems": [
+      {
+        "image": "assets/games/cap-patch.svg",
+        "label": "patch",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/cap-patch.svg",
+        "label": "patch",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/cap-patch.svg",
+        "label": "patch",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/cap.png",
+    "gameTargets": null,
+    "cheerText": "You did it! CAP!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Designer’s patch parade",
+    "gameSettings": {
+      "count": 3,
+      "cue": "☝ ✦ → ⊕",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/cap.png",
+        "label": "CAP"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/c.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/p.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/cap-1.mp3",
+      "assets/audio/blends/cap-2.mp3",
+      "assets/audio/blends/cap-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/cap-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/cap-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/cap-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/cap.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/cap-patch.svg",
+      "assets/audio/phonemes/c.mp3",
+      "assets/audio/phonemes/a-short.mp3",
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/blends/cap-1.mp3",
+      "assets/audio/blends/cap-2.mp3",
+      "assets/audio/blends/cap-3.mp3",
+      "assets/audio/words/cap.mp3",
+      "assets/scenes/cap.svg",
+      "assets/rewards/cap.svg"
+    ],
+    "adventure": {
+      "title": "Designer’s patch parade",
+      "theme": "studio",
+      "prompt": "Choose colorful patches. Make your own cap!",
+      "finale": "Start the fashion parade!",
+      "kind": "parade",
+      "scene": "assets/scenes/cap.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/cap.svg"
+    }
+  },
+  {
+    "word": "BED",
+    "letters": [
+      "b",
+      "e",
+      "d"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/e-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/d.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "b": "assets/audio/phonemes/b.mp3",
+      "e": "assets/audio/phonemes/e-short.mp3",
+      "d": "assets/audio/phonemes/d.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/bed-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bed-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bed-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/bed.mp3",
+    "audio": {
+      "src": "assets/audio/words/bed.mp3",
+      "kind": "word",
+      "text": "bed",
+      "duration": 0.75
+    },
+    "image": "assets/words/bed.png",
+    "choices": [
+      {
+        "id": "bed",
+        "image": "assets/words/bed.png",
+        "label": "bed"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "launcher",
+    "gamePrompt": "Toss fluffy pillows onto the sleepy bed!",
+    "gameItems": [
+      {
+        "image": "assets/games/bed-pillow.svg",
+        "label": "pillow",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bed-pillow.svg",
+        "label": "pillow",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bed-pillow.svg",
+        "label": "pillow",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/bed.png",
+    "gameTargets": null,
+    "cheerText": "You did it! BED!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Cloud pillow party",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ↙ ↗",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/bed.png",
+        "label": "BED"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/d.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/bed-1.mp3",
+      "assets/audio/blends/bed-2.mp3",
+      "assets/audio/blends/bed-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/bed-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bed-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bed-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/bed.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/bed-pillow.svg",
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/d.mp3",
+      "assets/audio/blends/bed-1.mp3",
+      "assets/audio/blends/bed-2.mp3",
+      "assets/audio/blends/bed-3.mp3",
+      "assets/audio/words/bed.mp3",
+      "assets/scenes/bed.svg",
+      "assets/rewards/bed.svg"
+    ],
+    "adventure": {
+      "title": "Cloud pillow party",
+      "theme": "bedroom",
+      "prompt": "Toss fluffy pillows onto the sleepy bed!",
+      "finale": "Tuck in the stars!",
+      "kind": "sleep",
+      "scene": "assets/scenes/bed.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/bed.svg"
+    }
+  },
+  {
+    "word": "HEN",
+    "letters": [
+      "h",
+      "e",
+      "n"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/h.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/e-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/n.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "h": "assets/audio/phonemes/h.mp3",
+      "e": "assets/audio/phonemes/e-short.mp3",
+      "n": "assets/audio/phonemes/n.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/hen-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/hen-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/hen-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/hen.mp3",
+    "audio": {
+      "src": "assets/audio/words/hen.mp3",
+      "kind": "word",
+      "text": "hen",
+      "duration": 0.75
+    },
+    "image": "assets/words/hen.png",
+    "choices": [
+      {
+        "id": "hen",
+        "image": "assets/words/hen.png",
+        "label": "hen"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "maze",
+    "gamePrompt": "Roll the egg through the garden to hen!",
+    "gameItems": [
+      {
+        "image": "assets/games/hen-egg.svg",
+        "label": "egg",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/hen-egg.svg",
+        "label": "egg",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/hen-egg.svg",
+        "label": "egg",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/hen.png",
+    "gameTargets": null,
+    "cheerText": "You did it! HEN!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Egg delivery garden",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ · · →",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true,
+      "route": [
+        {
+          "x": 12,
+          "y": 70
+        },
+        {
+          "x": 28,
+          "y": 49
+        },
+        {
+          "x": 43,
+          "y": 68
+        },
+        {
+          "x": 59,
+          "y": 35
+        },
+        {
+          "x": 75,
+          "y": 55
+        },
+        {
+          "x": 86,
+          "y": 28
+        }
+      ]
+    },
+    "targets": [
+      {
+        "image": "assets/words/hen.png",
+        "label": "HEN"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/h.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/n.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/hen-1.mp3",
+      "assets/audio/blends/hen-2.mp3",
+      "assets/audio/blends/hen-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/hen-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/hen-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/hen-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/hen.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/hen-egg.svg",
+      "assets/audio/phonemes/h.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/n.mp3",
+      "assets/audio/blends/hen-1.mp3",
+      "assets/audio/blends/hen-2.mp3",
+      "assets/audio/blends/hen-3.mp3",
+      "assets/audio/words/hen.mp3",
+      "assets/scenes/hen.svg",
+      "assets/rewards/hen.svg"
+    ],
+    "adventure": {
+      "title": "Egg delivery garden",
+      "theme": "farm",
+      "prompt": "Roll the egg through the garden to hen!",
+      "finale": "Hatch a little surprise!",
+      "kind": "hatch",
+      "scene": "assets/scenes/hen.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/hen.svg"
+    }
+  },
+  {
+    "word": "PEN",
+    "letters": [
+      "p",
+      "e",
+      "n"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/p.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/e-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/n.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "p": "assets/audio/phonemes/p.mp3",
+      "e": "assets/audio/phonemes/e-short.mp3",
+      "n": "assets/audio/phonemes/n.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/pen-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pen-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pen-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/pen.mp3",
+    "audio": {
+      "src": "assets/audio/words/pen.mp3",
+      "kind": "word",
+      "text": "pen",
+      "duration": 0.75
+    },
+    "image": "assets/words/pen.png",
+    "choices": [
+      {
+        "id": "pen",
+        "image": "assets/words/pen.png",
+        "label": "pen"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "trail",
+    "gamePrompt": "Follow the ink trail to draw a surprise!",
+    "gameItems": [
+      {
+        "image": "assets/games/pen-pen.svg",
+        "label": "pen",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/words/cat.png",
+        "label": "cat",
+        "match": false
+      },
+      {
+        "image": "assets/games/pen-pen.svg",
+        "label": "pen",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/pen.png",
+    "gameTargets": null,
+    "cheerText": "You did it! PEN!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Rainbow drawing studio",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ · · →",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true,
+      "route": [
+        {
+          "x": 12,
+          "y": 70
+        },
+        {
+          "x": 28,
+          "y": 49
+        },
+        {
+          "x": 43,
+          "y": 68
+        },
+        {
+          "x": 59,
+          "y": 35
+        },
+        {
+          "x": 75,
+          "y": 55
+        },
+        {
+          "x": 86,
+          "y": 28
+        }
+      ]
+    },
+    "targets": [
+      {
+        "image": "assets/words/pen.png",
+        "label": "PEN"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/n.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/pen-1.mp3",
+      "assets/audio/blends/pen-2.mp3",
+      "assets/audio/blends/pen-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/pen-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pen-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pen-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/pen.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/pen-pen.svg",
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/n.mp3",
+      "assets/audio/blends/pen-1.mp3",
+      "assets/audio/blends/pen-2.mp3",
+      "assets/audio/blends/pen-3.mp3",
+      "assets/audio/words/pen.mp3",
+      "assets/scenes/pen.svg",
+      "assets/rewards/pen.svg"
+    ],
+    "adventure": {
+      "title": "Rainbow drawing studio",
+      "theme": "studio",
+      "prompt": "Follow the ink trail to draw a surprise!",
+      "finale": "Bring your drawing to life!",
+      "kind": "draw",
+      "scene": "assets/scenes/pen.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/pen.svg"
+    }
+  },
+  {
+    "word": "WEB",
+    "letters": [
+      "w",
+      "e",
+      "b"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/w.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/e-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "w": "assets/audio/phonemes/w.mp3",
+      "e": "assets/audio/phonemes/e-short.mp3",
+      "b": "assets/audio/phonemes/b.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/web-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/web-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/web-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/web.mp3",
+    "audio": {
+      "src": "assets/audio/words/web.mp3",
+      "kind": "word",
+      "text": "web",
+      "duration": 0.75
+    },
+    "image": "assets/words/web.png",
+    "choices": [
+      {
+        "id": "web",
+        "image": "assets/words/web.png",
+        "label": "web"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "moving-tap",
+    "gamePrompt": "Catch dancing drops. Make the web sparkle!",
+    "gameItems": [
+      {
+        "image": "assets/games/web-drop.svg",
+        "label": "drop",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/web-drop.svg",
+        "label": "drop",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/web-drop.svg",
+        "label": "drop",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/web.png",
+    "gameTargets": null,
+    "cheerText": "You did it! WEB!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Dewdrop orchestra",
+    "gameSettings": {
+      "count": 5,
+      "cue": "☝ ✦",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/web.png",
+        "label": "WEB"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/w.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/b.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/web-1.mp3",
+      "assets/audio/blends/web-2.mp3",
+      "assets/audio/blends/web-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/web-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/web-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/web-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/web.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/web-drop.svg",
+      "assets/audio/phonemes/w.mp3",
+      "assets/audio/phonemes/e-short.mp3",
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/blends/web-1.mp3",
+      "assets/audio/blends/web-2.mp3",
+      "assets/audio/blends/web-3.mp3",
+      "assets/audio/words/web.mp3",
+      "assets/scenes/web.svg",
+      "assets/rewards/web.svg"
+    ],
+    "adventure": {
+      "title": "Dewdrop orchestra",
+      "theme": "garden",
+      "prompt": "Catch dancing drops. Make the web sparkle!",
+      "finale": "Play the sparkling web!",
+      "kind": "music",
+      "scene": "assets/scenes/web.svg",
+      "rounds": 5,
+      "reward": "assets/rewards/web.svg"
+    }
+  },
+  {
+    "word": "BIB",
+    "letters": [
+      "b",
+      "i",
+      "b"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/i-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "b": "assets/audio/phonemes/b.mp3",
+      "i": "assets/audio/phonemes/i-short.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/bib-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bib-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bib-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/bib.mp3",
+    "audio": {
+      "src": "assets/audio/words/bib.mp3",
+      "kind": "word",
+      "text": "bib",
+      "duration": 0.75
+    },
+    "image": "assets/words/bib.png",
+    "choices": [
+      {
+        "id": "bib",
+        "image": "assets/words/bib.png",
+        "label": "bib"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "swipe-clean",
+    "gamePrompt": "Rub away the crumbs. Discover the bib’s colors!",
+    "gameItems": [
+      {
+        "image": "assets/games/bib-crumb.svg",
+        "label": "crumb",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bib-crumb.svg",
+        "label": "crumb",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bib-crumb.svg",
+        "label": "crumb",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/bib.png",
+    "gameTargets": null,
+    "cheerText": "You did it! BIB!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Messy picnic makeover",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ⟷",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/bib.png",
+        "label": "BIB"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/b.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/bib-1.mp3",
+      "assets/audio/blends/bib-2.mp3",
+      "assets/audio/blends/bib-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/bib-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bib-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bib-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/bib.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/bib-crumb.svg",
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/blends/bib-1.mp3",
+      "assets/audio/blends/bib-2.mp3",
+      "assets/audio/blends/bib-3.mp3",
+      "assets/audio/words/bib.mp3",
+      "assets/scenes/bib.svg",
+      "assets/rewards/bib.svg"
+    ],
+    "adventure": {
+      "title": "Messy picnic makeover",
+      "theme": "picnic",
+      "prompt": "Rub away the crumbs. Discover the bib’s colors!",
+      "finale": "Pop the clean-bib bubbles!",
+      "kind": "bubbles",
+      "scene": "assets/scenes/bib.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/bib.svg"
+    }
+  },
+  {
+    "word": "PIN",
+    "letters": [
+      "p",
+      "i",
+      "n"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/p.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/i-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/n.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "p": "assets/audio/phonemes/p.mp3",
+      "i": "assets/audio/phonemes/i-short.mp3",
+      "n": "assets/audio/phonemes/n.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/pin-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pin-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pin-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/pin.mp3",
+    "audio": {
+      "src": "assets/audio/words/pin.mp3",
+      "kind": "word",
+      "text": "pin",
+      "duration": 0.75
+    },
+    "image": "assets/words/pin.png",
+    "choices": [
+      {
+        "id": "pin",
+        "image": "assets/words/pin.png",
+        "label": "pin"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "find",
+    "gamePrompt": "Spot the colorful pin as the toys change places!",
+    "gameItems": [
+      {
+        "image": "assets/games/pin-pin.svg",
+        "label": "pin",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/words/cat.png",
+        "label": "cat",
+        "match": false
+      },
+      {
+        "image": "assets/games/pin-pin.svg",
+        "label": "pin",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/pin.png",
+    "gameTargets": null,
+    "cheerText": "You did it! PIN!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Pin detective workshop",
+    "gameSettings": {
+      "count": 5,
+      "cue": "☝ ?",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/pin.png",
+        "label": "PIN"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/n.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/pin-1.mp3",
+      "assets/audio/blends/pin-2.mp3",
+      "assets/audio/blends/pin-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/pin-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pin-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pin-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/pin.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/pin-pin.svg",
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/n.mp3",
+      "assets/audio/blends/pin-1.mp3",
+      "assets/audio/blends/pin-2.mp3",
+      "assets/audio/blends/pin-3.mp3",
+      "assets/audio/words/pin.mp3",
+      "assets/scenes/pin.svg",
+      "assets/rewards/pin.svg"
+    ],
+    "adventure": {
+      "title": "Pin detective workshop",
+      "theme": "studio",
+      "prompt": "Spot the colorful pin as the toys change places!",
+      "finale": "Launch the pinwheel!",
+      "kind": "pinwheel",
+      "scene": "assets/scenes/pin.svg",
+      "rounds": 5,
+      "reward": "assets/rewards/pin.svg"
+    }
+  },
+  {
+    "word": "LID",
+    "letters": [
+      "l",
+      "i",
+      "d"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/l.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/i-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/d.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "l": "assets/audio/phonemes/l.mp3",
+      "i": "assets/audio/phonemes/i-short.mp3",
+      "d": "assets/audio/phonemes/d.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/lid-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/lid-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/lid-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/lid.mp3",
+    "audio": {
+      "src": "assets/audio/words/lid.mp3",
+      "kind": "word",
+      "text": "lid",
+      "duration": 0.75
+    },
+    "image": "assets/words/lid.png",
+    "choices": [
+      {
+        "id": "lid",
+        "image": "assets/words/lid.png",
+        "label": "lid"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "spin-fit",
+    "gamePrompt": "Choose, turn, and match the lids to their pots!",
+    "gameItems": [
+      {
+        "image": "assets/games/lid-lid-1.svg",
+        "label": "lid",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/lid-lid-2.svg",
+        "label": "lid",
+        "targetIndex": 1
+      },
+      {
+        "image": "assets/games/lid-lid-3.svg",
+        "label": "lid",
+        "targetIndex": 2
+      }
+    ],
+    "targetImage": "assets/words/lid.png",
+    "gameTargets": [
+      {
+        "image": "assets/games/lid-target-1.svg",
+        "label": "Matching place 1"
+      },
+      {
+        "image": "assets/games/lid-target-2.svg",
+        "label": "Matching place 2"
+      },
+      {
+        "image": "assets/games/lid-target-3.svg",
+        "label": "Matching place 3"
+      }
+    ],
+    "cheerText": "You did it! LID!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Silly soup kitchen",
+    "gameSettings": {
+      "count": 3,
+      "cue": "☝ ↻ ◯",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/games/lid-target-1.svg",
+        "label": "Matching place 1"
+      },
+      {
+        "image": "assets/games/lid-target-2.svg",
+        "label": "Matching place 2"
+      },
+      {
+        "image": "assets/games/lid-target-3.svg",
+        "label": "Matching place 3"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/l.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/d.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/lid-1.mp3",
+      "assets/audio/blends/lid-2.mp3",
+      "assets/audio/blends/lid-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/lid-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/lid-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/lid-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/lid.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/lid-lid-1.svg",
+      "assets/games/lid-lid-2.svg",
+      "assets/games/lid-lid-3.svg",
+      "assets/games/lid-target-1.svg",
+      "assets/games/lid-target-2.svg",
+      "assets/games/lid-target-3.svg",
+      "assets/audio/phonemes/l.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/d.mp3",
+      "assets/audio/blends/lid-1.mp3",
+      "assets/audio/blends/lid-2.mp3",
+      "assets/audio/blends/lid-3.mp3",
+      "assets/audio/words/lid.mp3",
+      "assets/scenes/lid.svg",
+      "assets/rewards/lid.svg"
+    ],
+    "adventure": {
+      "title": "Silly soup kitchen",
+      "theme": "kitchen",
+      "prompt": "Choose, turn, and match the lids to their pots!",
+      "finale": "Make the soup bubble!",
+      "kind": "soup",
+      "scene": "assets/scenes/lid.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/lid.svg"
+    }
+  },
+  {
+    "word": "FISH",
+    "letters": [
+      "f",
+      "i",
+      "sh"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/f.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/i-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/sh.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "f": "assets/audio/phonemes/f.mp3",
+      "i": "assets/audio/phonemes/i-short.mp3",
+      "sh": "assets/audio/phonemes/sh.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/fish-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/fish-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/fish-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/fish.mp3",
+    "audio": {
+      "src": "assets/audio/words/fish.mp3",
+      "kind": "word",
+      "text": "fish",
+      "duration": 0.75
+    },
+    "image": "assets/words/fish.png",
+    "choices": [
+      {
+        "id": "fish",
+        "image": "assets/words/fish.png",
+        "label": "fish"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "tap-pop",
+    "gamePrompt": "Find the glowing bubbles. Free the rainbow fish!",
+    "gameItems": [
+      {
+        "image": "assets/games/fish-bubble.svg",
+        "label": "bubble",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/fish-bubble.svg",
+        "label": "bubble",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/fish-bubble.svg",
+        "label": "bubble",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/fish.png",
+    "gameTargets": null,
+    "cheerText": "You did it! FISH!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Coral bubble reef",
+    "gameSettings": {
+      "count": 5,
+      "cue": "☝ ○",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/fish.png",
+        "label": "FISH"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/f.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/sh.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/fish-1.mp3",
+      "assets/audio/blends/fish-2.mp3",
+      "assets/audio/blends/fish-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/fish-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/fish-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/fish-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/fish.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/fish-bubble.svg",
+      "assets/audio/phonemes/f.mp3",
+      "assets/audio/phonemes/i-short.mp3",
+      "assets/audio/phonemes/sh.mp3",
+      "assets/audio/blends/fish-1.mp3",
+      "assets/audio/blends/fish-2.mp3",
+      "assets/audio/blends/fish-3.mp3",
+      "assets/audio/words/fish.mp3",
+      "assets/scenes/fish.svg",
+      "assets/rewards/fish.svg"
+    ],
+    "adventure": {
+      "title": "Coral bubble reef",
+      "theme": "ocean",
+      "prompt": "Find the glowing bubbles. Free the rainbow fish!",
+      "finale": "Swim through the reef!",
+      "kind": "swim",
+      "scene": "assets/scenes/fish.svg",
+      "rounds": 5,
+      "reward": "assets/rewards/fish.svg"
+    }
+  },
+  {
+    "word": "LOG",
+    "letters": [
+      "l",
+      "o",
+      "g"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/l.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/o-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/g.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "l": "assets/audio/phonemes/l.mp3",
+      "o": "assets/audio/phonemes/o-short.mp3",
+      "g": "assets/audio/phonemes/g.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/log-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/log-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/log-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/log.mp3",
+    "audio": {
+      "src": "assets/audio/words/log.mp3",
+      "kind": "word",
+      "text": "log",
+      "duration": 0.75
+    },
+    "image": "assets/words/log.png",
+    "choices": [
+      {
+        "id": "log",
+        "image": "assets/words/log.png",
+        "label": "log"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "swipe-clean",
+    "gamePrompt": "Sweep the leaves. Uncover tiny woodland treasures!",
+    "gameItems": [
+      {
+        "image": "assets/games/log-leaf.svg",
+        "label": "leaf",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/log-leaf.svg",
+        "label": "leaf",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/log-leaf.svg",
+        "label": "leaf",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/log.png",
+    "gameTargets": null,
+    "cheerText": "You did it! LOG!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Woodland discovery",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ⟷",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/log.png",
+        "label": "LOG"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/l.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/g.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/log-1.mp3",
+      "assets/audio/blends/log-2.mp3",
+      "assets/audio/blends/log-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/log-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/log-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/log-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/log.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/log-leaf.svg",
+      "assets/audio/phonemes/l.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/g.mp3",
+      "assets/audio/blends/log-1.mp3",
+      "assets/audio/blends/log-2.mp3",
+      "assets/audio/blends/log-3.mp3",
+      "assets/audio/words/log.mp3",
+      "assets/scenes/log.svg",
+      "assets/rewards/log.svg"
+    ],
+    "adventure": {
+      "title": "Woodland discovery",
+      "theme": "forest",
+      "prompt": "Sweep the leaves. Uncover tiny woodland treasures!",
+      "finale": "Meet the forest friends!",
+      "kind": "friends",
+      "scene": "assets/scenes/log.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/log.svg"
+    }
+  },
+  {
+    "word": "MOP",
+    "letters": [
+      "m",
+      "o",
+      "p"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/m.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/o-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/p.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "m": "assets/audio/phonemes/m.mp3",
+      "o": "assets/audio/phonemes/o-short.mp3",
+      "p": "assets/audio/phonemes/p.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/mop-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/mop-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/mop-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/mop.mp3",
+    "audio": {
+      "src": "assets/audio/words/mop.mp3",
+      "kind": "word",
+      "text": "mop",
+      "duration": 0.75
+    },
+    "image": "assets/words/mop.png",
+    "choices": [
+      {
+        "id": "mop",
+        "image": "assets/words/mop.png",
+        "label": "mop"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "swipe-clean",
+    "gamePrompt": "Scrub the puddles until the floor shines!",
+    "gameItems": [
+      {
+        "image": "assets/games/mop-puddle.svg",
+        "label": "puddle",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/mop-puddle.svg",
+        "label": "puddle",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/mop-puddle.svg",
+        "label": "puddle",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/mop.png",
+    "gameTargets": null,
+    "cheerText": "You did it! MOP!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Rainbow floor rescue",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ⟷",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/mop.png",
+        "label": "MOP"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/m.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/p.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/mop-1.mp3",
+      "assets/audio/blends/mop-2.mp3",
+      "assets/audio/blends/mop-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/mop-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/mop-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/mop-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/mop.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/mop-puddle.svg",
+      "assets/audio/phonemes/m.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/blends/mop-1.mp3",
+      "assets/audio/blends/mop-2.mp3",
+      "assets/audio/blends/mop-3.mp3",
+      "assets/audio/words/mop.mp3",
+      "assets/scenes/mop.svg",
+      "assets/rewards/mop.svg"
+    ],
+    "adventure": {
+      "title": "Rainbow floor rescue",
+      "theme": "kitchen",
+      "prompt": "Scrub the puddles until the floor shines!",
+      "finale": "Slide across the shiny floor!",
+      "kind": "slide",
+      "scene": "assets/scenes/mop.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/mop.svg"
+    }
+  },
+  {
+    "word": "POT",
+    "letters": [
+      "p",
+      "o",
+      "t"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/p.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/o-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/t.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "p": "assets/audio/phonemes/p.mp3",
+      "o": "assets/audio/phonemes/o-short.mp3",
+      "t": "assets/audio/phonemes/t.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/pot-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pot-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pot-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/pot.mp3",
+    "audio": {
+      "src": "assets/audio/words/pot.mp3",
+      "kind": "word",
+      "text": "pot",
+      "duration": 0.75
+    },
+    "image": "assets/words/pot.png",
+    "choices": [
+      {
+        "id": "pot",
+        "image": "assets/words/pot.png",
+        "label": "pot"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "launcher",
+    "gamePrompt": "Launch crunchy carrots into the bubbling pot!",
+    "gameItems": [
+      {
+        "image": "assets/games/pot-carrot.svg",
+        "label": "carrot",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/pot-carrot.svg",
+        "label": "carrot",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/pot-carrot.svg",
+        "label": "carrot",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/pot.png",
+    "gameTargets": null,
+    "cheerText": "You did it! POT!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Rainbow soup chef",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ↙ ↗",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/pot.png",
+        "label": "POT"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/t.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/pot-1.mp3",
+      "assets/audio/blends/pot-2.mp3",
+      "assets/audio/blends/pot-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/pot-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/pot-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/pot-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/pot.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/pot-carrot.svg",
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/t.mp3",
+      "assets/audio/blends/pot-1.mp3",
+      "assets/audio/blends/pot-2.mp3",
+      "assets/audio/blends/pot-3.mp3",
+      "assets/audio/words/pot.mp3",
+      "assets/scenes/pot.svg",
+      "assets/rewards/pot.svg"
+    ],
+    "adventure": {
+      "title": "Rainbow soup chef",
+      "theme": "kitchen",
+      "prompt": "Launch crunchy carrots into the bubbling pot!",
+      "finale": "Stir your rainbow soup!",
+      "kind": "stir",
+      "scene": "assets/scenes/pot.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/pot.svg"
+    }
+  },
+  {
+    "word": "FOX",
+    "letters": [
+      "f",
+      "o",
+      "x"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/f.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/o-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/ks.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "f": "assets/audio/phonemes/f.mp3",
+      "o": "assets/audio/phonemes/o-short.mp3",
+      "x": "assets/audio/phonemes/ks.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/fox-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/fox-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/fox-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/fox.mp3",
+    "audio": {
+      "src": "assets/audio/words/fox.mp3",
+      "kind": "word",
+      "text": "fox",
+      "duration": 0.75
+    },
+    "image": "assets/words/fox.png",
+    "choices": [
+      {
+        "id": "fox",
+        "image": "assets/words/fox.png",
+        "label": "fox"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "trail",
+    "gamePrompt": "Follow pawprints. Find fox’s secret hideaway!",
+    "gameItems": [
+      {
+        "image": "assets/games/fox-leaf.svg",
+        "label": "leaf",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/fox-leaf.svg",
+        "label": "leaf",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/fox-leaf.svg",
+        "label": "leaf",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/fox.png",
+    "gameTargets": null,
+    "cheerText": "You did it! FOX!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Secret woodland trail",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ · · →",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true,
+      "route": [
+        {
+          "x": 12,
+          "y": 70
+        },
+        {
+          "x": 28,
+          "y": 49
+        },
+        {
+          "x": 43,
+          "y": 68
+        },
+        {
+          "x": 59,
+          "y": 35
+        },
+        {
+          "x": 75,
+          "y": 55
+        },
+        {
+          "x": 86,
+          "y": 28
+        }
+      ]
+    },
+    "targets": [
+      {
+        "image": "assets/words/fox.png",
+        "label": "FOX"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/f.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/ks.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/fox-1.mp3",
+      "assets/audio/blends/fox-2.mp3",
+      "assets/audio/blends/fox-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/fox-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/fox-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/fox-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/fox.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/fox-leaf.svg",
+      "assets/audio/phonemes/f.mp3",
+      "assets/audio/phonemes/o-short.mp3",
+      "assets/audio/phonemes/ks.mp3",
+      "assets/audio/blends/fox-1.mp3",
+      "assets/audio/blends/fox-2.mp3",
+      "assets/audio/blends/fox-3.mp3",
+      "assets/audio/words/fox.mp3",
+      "assets/scenes/fox.svg",
+      "assets/rewards/fox.svg"
+    ],
+    "adventure": {
+      "title": "Secret woodland trail",
+      "theme": "forest",
+      "prompt": "Follow pawprints. Find fox’s secret hideaway!",
+      "finale": "Play woodland peekaboo!",
+      "kind": "peek",
+      "scene": "assets/scenes/fox.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/fox.svg"
+    }
+  },
+  {
+    "word": "CUP",
+    "letters": [
+      "c",
+      "u",
+      "p"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/c.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/u-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/p.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "c": "assets/audio/phonemes/c.mp3",
+      "u": "assets/audio/phonemes/u-short.mp3",
+      "p": "assets/audio/phonemes/p.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/cup-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/cup-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/cup-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/cup.mp3",
+    "audio": {
+      "src": "assets/audio/words/cup.mp3",
+      "kind": "word",
+      "text": "cup",
+      "duration": 0.75
+    },
+    "image": "assets/words/cup.png",
+    "choices": [
+      {
+        "id": "cup",
+        "image": "assets/words/cup.png",
+        "label": "cup"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "sort-snap",
+    "gamePrompt": "Match the colorful cups to their saucers!",
+    "gameItems": [
+      {
+        "image": "assets/games/cup-cup-1.svg",
+        "label": "cup",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/cup-cup-2.svg",
+        "label": "cup",
+        "targetIndex": 1
+      },
+      {
+        "image": "assets/games/cup-cup-3.svg",
+        "label": "cup",
+        "targetIndex": 2
+      }
+    ],
+    "targetImage": "assets/words/cup.png",
+    "gameTargets": [
+      {
+        "image": "assets/games/cup-target-1.svg",
+        "label": "Matching place 1"
+      },
+      {
+        "image": "assets/games/cup-target-2.svg",
+        "label": "Matching place 2"
+      },
+      {
+        "image": "assets/games/cup-target-3.svg",
+        "label": "Matching place 3"
+      }
+    ],
+    "cheerText": "You did it! CUP!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Teddy’s tea party",
+    "gameSettings": {
+      "count": 3,
+      "cue": "☝ → ◯",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/games/cup-target-1.svg",
+        "label": "Matching place 1"
+      },
+      {
+        "image": "assets/games/cup-target-2.svg",
+        "label": "Matching place 2"
+      },
+      {
+        "image": "assets/games/cup-target-3.svg",
+        "label": "Matching place 3"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/c.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/p.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/cup-1.mp3",
+      "assets/audio/blends/cup-2.mp3",
+      "assets/audio/blends/cup-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/cup-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/cup-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/cup-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/cup.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/cup-cup-1.svg",
+      "assets/games/cup-cup-2.svg",
+      "assets/games/cup-cup-3.svg",
+      "assets/games/cup-target-1.svg",
+      "assets/games/cup-target-2.svg",
+      "assets/games/cup-target-3.svg",
+      "assets/audio/phonemes/c.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/p.mp3",
+      "assets/audio/blends/cup-1.mp3",
+      "assets/audio/blends/cup-2.mp3",
+      "assets/audio/blends/cup-3.mp3",
+      "assets/audio/words/cup.mp3",
+      "assets/scenes/cup.svg",
+      "assets/rewards/cup.svg"
+    ],
+    "adventure": {
+      "title": "Teddy’s tea party",
+      "theme": "picnic",
+      "prompt": "Match the colorful cups to their saucers!",
+      "finale": "Pour the pretend tea!",
+      "kind": "tea",
+      "scene": "assets/scenes/cup.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/cup.svg"
+    }
+  },
+  {
+    "word": "BUS",
+    "letters": [
+      "b",
+      "u",
+      "s"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/b.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/u-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/s.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "b": "assets/audio/phonemes/b.mp3",
+      "u": "assets/audio/phonemes/u-short.mp3",
+      "s": "assets/audio/phonemes/s.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/bus-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bus-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bus-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/bus.mp3",
+    "audio": {
+      "src": "assets/audio/words/bus.mp3",
+      "kind": "word",
+      "text": "bus",
+      "duration": 0.75
+    },
+    "image": "assets/words/bus.png",
+    "choices": [
+      {
+        "id": "bus",
+        "image": "assets/words/bus.png",
+        "label": "bus"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "guide-route",
+    "gamePrompt": "Drive the winding road. Pick up your friends!",
+    "gameItems": [
+      {
+        "image": "assets/games/bus-passenger.svg",
+        "label": "passenger",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bus-passenger.svg",
+        "label": "passenger",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/bus-passenger.svg",
+        "label": "passenger",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/bus.png",
+    "gameTargets": null,
+    "cheerText": "You did it! BUS!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Happy town road trip",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ → ☺",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true,
+      "route": [
+        {
+          "x": 12,
+          "y": 70
+        },
+        {
+          "x": 28,
+          "y": 49
+        },
+        {
+          "x": 43,
+          "y": 68
+        },
+        {
+          "x": 59,
+          "y": 35
+        },
+        {
+          "x": 75,
+          "y": 55
+        },
+        {
+          "x": 86,
+          "y": 28
+        }
+      ]
+    },
+    "targets": [
+      {
+        "image": "assets/words/bus.png",
+        "label": "BUS"
+      }
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/s.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/bus-1.mp3",
+      "assets/audio/blends/bus-2.mp3",
+      "assets/audio/blends/bus-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/bus-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/bus-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/bus-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/bus.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/bus-passenger.svg",
+      "assets/audio/phonemes/b.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/s.mp3",
+      "assets/audio/blends/bus-1.mp3",
+      "assets/audio/blends/bus-2.mp3",
+      "assets/audio/blends/bus-3.mp3",
+      "assets/audio/words/bus.mp3",
+      "assets/scenes/bus.svg",
+      "assets/rewards/bus.svg"
+    ],
+    "adventure": {
+      "title": "Happy town road trip",
+      "theme": "town",
+      "prompt": "Drive the winding road. Pick up your friends!",
+      "finale": "Beep! Start the bus parade!",
+      "kind": "beep",
+      "scene": "assets/scenes/bus.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/bus.svg"
+    }
+  },
+  {
+    "word": "MUD",
+    "letters": [
+      "m",
+      "u",
+      "d"
+    ],
+    "sounds": [
+      {
+        "src": "assets/audio/phonemes/m.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/u-short.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      },
+      {
+        "src": "assets/audio/phonemes/d.mp3",
+        "kind": "phoneme",
+        "text": "",
+        "duration": 0.48
+      }
+    ],
+    "phonemes": {
+      "m": "assets/audio/phonemes/m.mp3",
+      "u": "assets/audio/phonemes/u-short.mp3",
+      "d": "assets/audio/phonemes/d.mp3"
+    },
+    "blends": [
+      {
+        "src": "assets/audio/blends/mud-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/mud-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/mud-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "wordAudio": "assets/audio/words/mud.mp3",
+    "audio": {
+      "src": "assets/audio/words/mud.mp3",
+      "kind": "word",
+      "text": "mud",
+      "duration": 0.75
+    },
+    "image": "assets/words/mud.png",
+    "choices": [
+      {
+        "id": "mud",
+        "image": "assets/words/mud.png",
+        "label": "mud"
+      },
+      {
+        "id": "cat",
+        "image": "assets/words/cat.png",
+        "label": "cat"
+      },
+      {
+        "id": "dog",
+        "image": "assets/words/dog.png",
+        "label": "dog"
+      }
+    ],
+    "gameType": "swipe-clean",
+    "gamePrompt": "Brush the grass, then splash in the mud!",
+    "gameItems": [
+      {
+        "image": "assets/games/mud-grass.svg",
+        "label": "grass",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/mud-grass.svg",
+        "label": "grass",
+        "targetIndex": 0
+      },
+      {
+        "image": "assets/games/mud-grass.svg",
+        "label": "grass",
+        "targetIndex": 0
+      }
+    ],
+    "targetImage": "assets/words/mud.png",
+    "gameTargets": null,
+    "cheerText": "You did it! MUD!",
+    "background": null,
+    "enabled": true,
+    "ready": true,
+    "gameTitle": "Dinosaur mud discovery",
+    "gameSettings": {
+      "count": 4,
+      "cue": "☝ ⟷ → ●",
+      "speed": 9,
+      "pathTolerance": 19,
+      "aimAssist": true
+    },
+    "targets": [
+      {
+        "image": "assets/words/mud.png",
+        "label": "MUD"
+      }
+    ],
+    "extraGameAssets": [
+      "assets/games/mud.svg"
+    ],
+    "phonemeAudio": [
+      "assets/audio/phonemes/m.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/d.mp3"
+    ],
+    "blendAudio": [
+      "assets/audio/blends/mud-1.mp3",
+      "assets/audio/blends/mud-2.mp3",
+      "assets/audio/blends/mud-3.mp3"
+    ],
+    "blendReview": [
+      {
+        "src": "assets/audio/blends/mud-1.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.5,
+        "through": 0
+      },
+      {
+        "src": "assets/audio/blends/mud-2.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 0.95,
+        "through": 1
+      },
+      {
+        "src": "assets/audio/blends/mud-3.mp3",
+        "kind": "blend",
+        "text": "",
+        "duration": 1.45,
+        "through": 2
+      }
+    ],
+    "requiredAssets": [
+      "assets/words/mud.png",
+      "assets/words/cat.png",
+      "assets/words/dog.png",
+      "assets/games/mud-grass.svg",
+      "assets/audio/phonemes/m.mp3",
+      "assets/audio/phonemes/u-short.mp3",
+      "assets/audio/phonemes/d.mp3",
+      "assets/audio/blends/mud-1.mp3",
+      "assets/audio/blends/mud-2.mp3",
+      "assets/audio/blends/mud-3.mp3",
+      "assets/audio/words/mud.mp3",
+      "assets/games/mud.svg",
+      "assets/scenes/mud.svg",
+      "assets/rewards/mud.svg"
+    ],
+    "adventure": {
+      "title": "Dinosaur mud discovery",
+      "theme": "prehistoric",
+      "prompt": "Brush the grass, then splash in the mud!",
+      "finale": "Find the hidden dinosaur!",
+      "kind": "dino",
+      "scene": "assets/scenes/mud.svg",
+      "rounds": 4,
+      "reward": "assets/rewards/mud.svg"
+    }
+  }
+]
